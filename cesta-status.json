@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-11-28T10:13:09+00:00",
-  "ofertas_ativas": 514,
-  "produtos_arquivados": 732,
-  "registrados_antes": 489,
-  "novos_links_confirmados": 85,
+  "atualizado_utc": "2026-11-28T22:08:38+00:00",
+  "ofertas_ativas": 530,
+  "produtos_arquivados": 743,
+  "registrados_antes": 514,
+  "novos_links_confirmados": 16,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -17,12 +17,12 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 38,
-      "mercados": 3
+      "ofertas": 40,
+      "mercados": 4
     },
     {
       "item": "Café",
-      "ofertas": 15,
+      "ofertas": 21,
       "mercados": 2
     },
     {
@@ -47,8 +47,8 @@
     },
     {
       "item": "Carne bovina",
-      "ofertas": 19,
-      "mercados": 1
+      "ofertas": 20,
+      "mercados": 2
     },
     {
       "item": "Farinha de trigo",

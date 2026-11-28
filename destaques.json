@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-28T10:13:09+00:00",
+  "gerado_em_utc": "2026-11-28T22:08:39+00:00",
   "data_referencia": "2026-11-28",
   "comparacoes": [
     {
@@ -10,13 +10,13 @@
       "marca": "Camil",
       "tamanho": "5",
       "unidade": "kg",
-      "preco_menor": 23.99,
+      "preco_menor": 24.99,
       "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-kg-1970",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
       "preco_maior": 32.99,
       "mercado_maior": "Pão de Açúcar (online)",
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
-      "diferenca": 9.0,
+      "diferenca": 8.0,
       "quantidade_mercados": 4,
       "atualizado": "2026-11-27"
     },
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 4.89,
       "quantidade_mercados": 2,
-      "atualizado": "2026-11-27"
+      "atualizado": "2026-11-28"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -68,8 +68,8 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
       "diferenca": 1.6,
-      "quantidade_mercados": 3,
-      "atualizado": "2026-11-26"
+      "quantidade_mercados": 4,
+      "atualizado": "2026-11-28"
     }
   ],
   "cidades": [
