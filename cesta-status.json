@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-11-28T22:08:38+00:00",
-  "ofertas_ativas": 530,
-  "produtos_arquivados": 743,
-  "registrados_antes": 514,
-  "novos_links_confirmados": 16,
+  "atualizado_utc": "2026-11-29T10:13:58+00:00",
+  "ofertas_ativas": 495,
+  "produtos_arquivados": 745,
+  "registrados_antes": 530,
+  "novos_links_confirmados": 47,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 34,
+      "ofertas": 33,
       "mercados": 4
     },
     {
@@ -17,12 +17,12 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 40,
+      "ofertas": 41,
       "mercados": 4
     },
     {
       "item": "Café",
-      "ofertas": 21,
+      "ofertas": 20,
       "mercados": 2
     },
     {
@@ -52,7 +52,7 @@
     },
     {
       "item": "Farinha de trigo",
-      "ofertas": 2,
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -87,13 +87,13 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 2,
-      "mercados": 2
+      "ofertas": 1,
+      "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 4,
-      "mercados": 2
+      "ofertas": 3,
+      "mercados": 1
     },
     {
       "item": "Papel higiênico",

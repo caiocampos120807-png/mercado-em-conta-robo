@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-28T22:08:39+00:00",
-  "data_referencia": "2026-11-28",
+  "gerado_em_utc": "2026-11-29T10:13:59+00:00",
+  "data_referencia": "2026-11-29",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -52,7 +52,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/9461/feijao-carioca-tipo-1-camil-pacote-1kg",
       "diferenca": 2.5,
       "quantidade_mercados": 4,
-      "atualizado": "2026-11-28"
+      "atualizado": "2026-11-29"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
