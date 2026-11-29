@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-29T10:13:59+00:00",
+  "gerado_em_utc": "2026-11-29T22:10:51+00:00",
   "data_referencia": "2026-11-29",
-  "ofertas_validadas": 495,
-  "produtos_distintos_total": 479,
+  "ofertas_validadas": 504,
+  "produtos_distintos_total": 488,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 4,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 479,
+      "produtos_distintos": 488,
       "produtos_comparaveis": 4,
-      "ofertas": 495,
+      "ofertas": 504,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 148
+          "skus": 149
         },
         {
           "nome": "Extra Mercado (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 334
+          "skus": 342
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 335
+      "ofertas": 343
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 153
+      "ofertas": 154
     },
     {
       "nome": "Extra Mercado (online)",
@@ -54,7 +54,7 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 245
+      "ofertas": 253
     },
     {
       "nome": "Carnes",
@@ -62,7 +62,7 @@
     },
     {
       "nome": "Laticínios",
-      "ofertas": 45
+      "ofertas": 46
     },
     {
       "nome": "Bebidas",

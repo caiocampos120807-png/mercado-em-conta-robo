@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-11-29T10:13:58+00:00",
-  "ofertas_ativas": 495,
+  "atualizado_utc": "2026-11-29T22:10:51+00:00",
+  "ofertas_ativas": 504,
   "produtos_arquivados": 745,
-  "registrados_antes": 530,
-  "novos_links_confirmados": 47,
+  "registrados_antes": 495,
+  "novos_links_confirmados": 9,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -67,7 +67,7 @@
     },
     {
       "item": "Iogurte",
-      "ofertas": 1,
+      "ofertas": 2,
       "mercados": 1
     },
     {
