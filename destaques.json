@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-30T10:46:10+00:00",
+  "gerado_em_utc": "2026-11-30T22:21:53+00:00",
   "data_referencia": "2026-11-30",
   "comparacoes": [
     {
@@ -10,32 +10,15 @@
       "marca": "Camil",
       "tamanho": "5",
       "unidade": "kg",
-      "preco_menor": 24.99,
+      "preco_menor": 21.19,
       "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
-      "preco_maior": 32.98,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
-      "diferenca": 7.99,
-      "quantidade_mercados": 3,
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-kg-1970",
+      "preco_maior": 32.99,
+      "mercado_maior": "Pão de Açúcar (online)",
+      "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
+      "diferenca": 11.8,
+      "quantidade_mercados": 4,
       "atualizado": "2026-11-30"
-    },
-    {
-      "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Água Sanitária Super Candida",
-      "marca": "Marca não identificada",
-      "tamanho": "2",
-      "unidade": "l",
-      "preco_menor": 4.99,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/agua-sanitaria-super-candida-2l-34",
-      "preco_maior": 9.88,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
-      "diferenca": 4.89,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-11-29"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -51,6 +34,23 @@
       "mercado_maior": "Carrefour (online)",
       "link_maior": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
       "diferenca": 3.2,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-11-30"
+    },
+    {
+      "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Água Sanitária Super Candida",
+      "marca": "Marca não identificada",
+      "tamanho": "2",
+      "unidade": "l",
+      "preco_menor": 7.09,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/agua-sanitaria-super-candida-2l-34",
+      "preco_maior": 9.88,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
+      "diferenca": 2.79,
       "quantidade_mercados": 2,
       "atualizado": "2026-11-30"
     },
@@ -78,21 +78,38 @@
       "marca": "Parmalat",
       "tamanho": "1",
       "unidade": "l",
-      "preco_menor": 4.99,
+      "preco_menor": 4.19,
       "mercado_menor": "Carrefour (online)",
       "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-tipo-a-parmalat-1-litro-2051",
       "preco_maior": 6.59,
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
-      "diferenca": 1.6,
+      "diferenca": 2.4,
       "quantidade_mercados": 4,
-      "atualizado": "2026-11-29"
+      "atualizado": "2026-11-30"
+    },
+    {
+      "sku": "agua mineral sem gas|minalba|volume|1500",
+      "cidade": "São Paulo / SP",
+      "produto": "Água Mineral sem Gás",
+      "marca": "Minalba",
+      "tamanho": "1.5",
+      "unidade": "l",
+      "preco_menor": 2.79,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/agua-mineral-sem-gas-minalba-15-litros-3517",
+      "preco_maior": 3.84,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-mineral-sem-gas-minalba-15-litros/1000023545",
+      "diferenca": 1.05,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-11-30"
     }
   ],
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 5
+      "comparacoes_com_diferenca": 6
     }
   ],
   "ofertas_rejeitadas": 0,

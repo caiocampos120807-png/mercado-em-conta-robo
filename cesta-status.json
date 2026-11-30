@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-11-30T10:46:10+00:00",
-  "ofertas_ativas": 492,
-  "produtos_arquivados": 797,
-  "registrados_antes": 504,
-  "novos_links_confirmados": 64,
+  "atualizado_utc": "2026-11-30T22:21:53+00:00",
+  "ofertas_ativas": 554,
+  "produtos_arquivados": 851,
+  "registrados_antes": 492,
+  "novos_links_confirmados": 62,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 33,
-      "mercados": 3
+      "ofertas": 34,
+      "mercados": 4
     },
     {
       "item": "Feijão",
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 41,
+      "ofertas": 42,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 11,
+      "ofertas": 16,
       "mercados": 2
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 89,
+      "ofertas": 90,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 20,
+      "ofertas": 22,
       "mercados": 2
     },
     {
@@ -164,6 +164,11 @@
       "item": "Aveia",
       "ofertas": 1,
       "mercados": 1
+    },
+    {
+      "item": "Água mineral",
+      "ofertas": 25,
+      "mercados": 2
     }
   ],
   "aviso": "Catálogo histórico inclui preços vencidos; somente precos.csv contém ofertas recentes. Preços antigos não são atualizados artificialmente."

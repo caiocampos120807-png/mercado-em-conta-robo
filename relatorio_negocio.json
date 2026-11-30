@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-30T10:46:10+00:00",
+  "gerado_em_utc": "2026-11-30T22:21:53+00:00",
   "data_referencia": "2026-11-30",
-  "ofertas_validadas": 492,
-  "produtos_distintos_total": 475,
+  "ofertas_validadas": 554,
+  "produtos_distintos_total": 535,
   "mercados_com_precos": 4,
-  "comparacoes_possiveis_por_cidade": 5,
+  "comparacoes_possiveis_por_cidade": 6,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 475,
-      "produtos_comparaveis": 5,
-      "ofertas": 492,
+      "produtos_distintos": 535,
+      "produtos_comparaveis": 6,
+      "ofertas": 554,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 145
+          "skus": 150
         },
         {
           "nome": "Extra Mercado (online)",
@@ -24,11 +24,11 @@
         },
         {
           "nome": "Pão de Açúcar (online)",
-          "skus": 2
+          "skus": 3
         },
         {
           "nome": "Sonda (online)",
-          "skus": 334
+          "skus": 390
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 336
+      "ofertas": 392
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 150
+      "ofertas": 155
     },
     {
       "nome": "Extra Mercado (online)",
@@ -48,25 +48,25 @@
     },
     {
       "nome": "Pão de Açúcar (online)",
-      "ofertas": 2
+      "ofertas": 3
     }
   ],
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 241
+      "ofertas": 272
     },
     {
       "nome": "Carnes",
-      "ofertas": 116
-    },
-    {
-      "nome": "Laticínios",
-      "ofertas": 48
+      "ofertas": 119
     },
     {
       "nome": "Bebidas",
-      "ofertas": 31
+      "ofertas": 56
+    },
+    {
+      "nome": "Laticínios",
+      "ofertas": 49
     },
     {
       "nome": "Limpeza",
@@ -78,7 +78,7 @@
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 17
+      "ofertas": 19
     }
   ],
   "registros_rejeitados": 0,
