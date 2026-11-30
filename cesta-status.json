@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-11-29T22:10:51+00:00",
-  "ofertas_ativas": 504,
-  "produtos_arquivados": 745,
-  "registrados_antes": 495,
-  "novos_links_confirmados": 9,
+  "atualizado_utc": "2026-11-30T10:46:10+00:00",
+  "ofertas_ativas": 492,
+  "produtos_arquivados": 797,
+  "registrados_antes": 504,
+  "novos_links_confirmados": 64,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
       "ofertas": 33,
-      "mercados": 4
+      "mercados": 3
     },
     {
       "item": "Feijão",
@@ -22,17 +22,22 @@
     },
     {
       "item": "Café",
-      "ofertas": 20,
-      "mercados": 2
+      "ofertas": 21,
+      "mercados": 3
+    },
+    {
+      "item": "Óleo de cozinha",
+      "ofertas": 1,
+      "mercados": 1
     },
     {
       "item": "Açúcar",
-      "ofertas": 9,
+      "ofertas": 11,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 5,
+      "ofertas": 6,
       "mercados": 2
     },
     {
@@ -51,12 +56,12 @@
       "mercados": 2
     },
     {
-      "item": "Farinha de trigo",
+      "item": "Molho de tomate",
       "ofertas": 1,
       "mercados": 1
     },
     {
-      "item": "Molho de tomate",
+      "item": "Manteiga ou margarina",
       "ofertas": 1,
       "mercados": 1
     },
@@ -67,12 +72,22 @@
     },
     {
       "item": "Iogurte",
-      "ofertas": 2,
+      "ofertas": 3,
+      "mercados": 2
+    },
+    {
+      "item": "Batata",
+      "ofertas": 1,
       "mercados": 1
     },
     {
       "item": "Cebola",
-      "ofertas": 1,
+      "ofertas": 2,
+      "mercados": 1
+    },
+    {
+      "item": "Tomate",
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -97,17 +112,12 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 7,
+      "ofertas": 8,
       "mercados": 1
     },
     {
       "item": "Detergente",
       "ofertas": 8,
-      "mercados": 1
-    },
-    {
-      "item": "Sabão em pó ou líquido",
-      "ofertas": 5,
       "mercados": 1
     },
     {
@@ -117,26 +127,41 @@
     },
     {
       "item": "Desinfetante",
+      "ofertas": 3,
+      "mercados": 1
+    },
+    {
+      "item": "Amaciante",
       "ofertas": 1,
       "mercados": 1
     },
     {
       "item": "Sabonete",
       "ofertas": 3,
-      "mercados": 2
+      "mercados": 1
     },
     {
       "item": "Pasta de dente",
+      "ofertas": 3,
+      "mercados": 2
+    },
+    {
+      "item": "Shampoo",
       "ofertas": 2,
       "mercados": 1
     },
     {
       "item": "Desodorante",
-      "ofertas": 1,
+      "ofertas": 2,
       "mercados": 1
     },
     {
       "item": "Biscoito",
+      "ofertas": 2,
+      "mercados": 1
+    },
+    {
+      "item": "Aveia",
       "ofertas": 1,
       "mercados": 1
     }

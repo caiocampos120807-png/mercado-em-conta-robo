@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-11-29T22:10:51+00:00",
-  "data_referencia": "2026-11-29",
+  "gerado_em_utc": "2026-11-30T10:46:10+00:00",
+  "data_referencia": "2026-11-30",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -13,12 +13,12 @@
       "preco_menor": 24.99,
       "mercado_menor": "Carrefour (online)",
       "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
-      "preco_maior": 32.99,
-      "mercado_maior": "Pão de Açúcar (online)",
-      "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
-      "diferenca": 8.0,
-      "quantidade_mercados": 4,
-      "atualizado": "2026-11-27"
+      "preco_maior": 32.98,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
+      "diferenca": 7.99,
+      "quantidade_mercados": 3,
+      "atualizado": "2026-11-30"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -38,6 +38,23 @@
       "atualizado": "2026-11-29"
     },
     {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 8.99,
+      "mercado_menor": "Sonda (online)",
+      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "preco_maior": 12.19,
+      "mercado_maior": "Carrefour (online)",
+      "link_maior": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "diferenca": 3.2,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-11-30"
+    },
+    {
       "sku": "feijao carioca|camil|massa|1000",
       "cidade": "São Paulo / SP",
       "produto": "Feijão carioca",
@@ -52,7 +69,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/9461/feijao-carioca-tipo-1-camil-pacote-1kg",
       "diferenca": 2.5,
       "quantidade_mercados": 4,
-      "atualizado": "2026-11-29"
+      "atualizado": "2026-11-30"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
@@ -75,7 +92,7 @@
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 4
+      "comparacoes_com_diferenca": 5
     }
   ],
   "ofertas_rejeitadas": 0,
