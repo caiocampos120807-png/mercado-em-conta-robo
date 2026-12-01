@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-01T11:38:19+00:00",
+  "gerado_em_utc": "2026-12-01T23:05:21+00:00",
   "data_referencia": "2026-12-01",
   "comparacoes": [
     {
@@ -18,7 +18,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 11.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-11-30"
+      "atualizado": "2026-12-01"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -52,7 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-11-30"
+      "atualizado": "2026-12-01"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -86,7 +86,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
       "diferenca": 2.4,
       "quantidade_mercados": 4,
-      "atualizado": "2026-11-30"
+      "atualizado": "2026-12-01"
     },
     {
       "sku": "agua mineral sem gas|minalba|volume|1500",
