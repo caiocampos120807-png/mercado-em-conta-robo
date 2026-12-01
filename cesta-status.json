@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-11-30T22:21:53+00:00",
-  "ofertas_ativas": 554,
-  "produtos_arquivados": 851,
-  "registrados_antes": 492,
-  "novos_links_confirmados": 62,
+  "atualizado_utc": "2026-12-01T11:38:19+00:00",
+  "ofertas_ativas": 486,
+  "produtos_arquivados": 874,
+  "registrados_antes": 554,
+  "novos_links_confirmados": 37,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 21,
+      "ofertas": 19,
       "mercados": 3
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 16,
+      "ofertas": 14,
       "mercados": 2
     },
     {
@@ -112,12 +112,12 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 8,
+      "ofertas": 7,
       "mercados": 1
     },
     {
       "item": "Detergente",
-      "ofertas": 8,
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "item": "Pasta de dente",
-      "ofertas": 3,
-      "mercados": 2
+      "ofertas": 1,
+      "mercados": 1
     },
     {
       "item": "Shampoo",
@@ -167,7 +167,7 @@
     },
     {
       "item": "Água mineral",
-      "ofertas": 25,
+      "ofertas": 34,
       "mercados": 2
     }
   ],
