@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-02T11:37:26+00:00",
-  "ofertas_ativas": 524,
-  "produtos_arquivados": 903,
-  "registrados_antes": 517,
-  "novos_links_confirmados": 66,
+  "atualizado_utc": "2026-12-02T23:11:36+00:00",
+  "ofertas_ativas": 540,
+  "produtos_arquivados": 917,
+  "registrados_antes": 524,
+  "novos_links_confirmados": 16,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 34,
+      "ofertas": 35,
       "mercados": 4
     },
     {
@@ -17,18 +17,18 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 44,
+      "ofertas": 45,
       "mercados": 4
     },
     {
       "item": "Café",
-      "ofertas": 20,
+      "ofertas": 21,
       "mercados": 3
     },
     {
       "item": "Óleo de cozinha",
-      "ofertas": 1,
-      "mercados": 1
+      "ofertas": 2,
+      "mercados": 2
     },
     {
       "item": "Açúcar",
@@ -52,7 +52,7 @@
     },
     {
       "item": "Carne bovina",
-      "ofertas": 22,
+      "ofertas": 23,
       "mercados": 2
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "item": "Água mineral",
-      "ofertas": 46,
+      "ofertas": 48,
       "mercados": 2
     }
   ],
