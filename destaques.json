@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-01T23:05:21+00:00",
-  "data_referencia": "2026-12-01",
+  "gerado_em_utc": "2026-12-02T11:37:26+00:00",
+  "data_referencia": "2026-12-02",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -12,29 +12,12 @@
       "unidade": "kg",
       "preco_menor": 21.19,
       "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-kg-1970",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
       "preco_maior": 32.99,
       "mercado_maior": "Pão de Açúcar (online)",
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 11.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-01"
-    },
-    {
-      "sku": "arroz branco|camil|massa|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "2",
-      "unidade": "kg",
-      "preco_menor": 8.99,
-      "mercado_menor": "Sonda (online)",
-      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
-      "preco_maior": 12.19,
-      "mercado_maior": "Carrefour (online)",
-      "link_maior": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
-      "diferenca": 3.2,
-      "quantidade_mercados": 2,
       "atualizado": "2026-12-01"
     },
     {
@@ -62,14 +45,14 @@
       "tamanho": "1",
       "unidade": "kg",
       "preco_menor": 7.99,
-      "mercado_menor": "Sonda (online)",
-      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/feijao-carioca-camil-1kg-2927",
       "preco_maior": 10.49,
       "mercado_maior": "Pão de Açúcar (online)",
       "link_maior": "https://www.paodeacucar.com/produto/9461/feijao-carioca-tipo-1-camil-pacote-1kg",
       "diferenca": 2.5,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-01"
+      "atualizado": "2026-12-02"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
@@ -81,10 +64,10 @@
       "preco_menor": 4.19,
       "mercado_menor": "Carrefour (online)",
       "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-tipo-a-parmalat-1-litro-2051",
-      "preco_maior": 6.59,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
-      "diferenca": 2.4,
+      "preco_maior": 6.29,
+      "mercado_maior": "Pão de Açúcar (online)",
+      "link_maior": "https://www.paodeacucar.com/produto/97827/leite-longa-vida-integral-parmalat-1-litro",
+      "diferenca": 2.1,
       "quantidade_mercados": 4,
       "atualizado": "2026-12-01"
     },
@@ -104,6 +87,23 @@
       "diferenca": 1.05,
       "quantidade_mercados": 2,
       "atualizado": "2026-11-30"
+    },
+    {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 8.99,
+      "mercado_menor": "Sonda (online)",
+      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "preco_maior": 9.89,
+      "mercado_maior": "Carrefour (online)",
+      "link_maior": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "diferenca": 0.9,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-02"
     }
   ],
   "cidades": [
