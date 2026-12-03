@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-03T11:44:31+00:00",
+  "gerado_em_utc": "2026-12-03T23:05:43+00:00",
   "data_referencia": "2026-12-03",
   "comparacoes": [
     {
@@ -52,7 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-02"
+      "atualizado": "2026-12-03"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -86,7 +86,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/97827/leite-longa-vida-integral-parmalat-1-litro",
       "diferenca": 2.1,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-02"
+      "atualizado": "2026-12-03"
     }
   ],
   "cidades": [

@@ -1,18 +1,18 @@
 {
-  "atualizado_utc": "2026-12-03T11:44:30+00:00",
-  "ofertas_ativas": 512,
-  "produtos_arquivados": 951,
-  "registrados_antes": 540,
-  "novos_links_confirmados": 34,
+  "atualizado_utc": "2026-12-03T23:05:43+00:00",
+  "ofertas_ativas": 537,
+  "produtos_arquivados": 975,
+  "registrados_antes": 512,
+  "novos_links_confirmados": 25,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 36,
+      "ofertas": 37,
       "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 20,
+      "ofertas": 21,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 10,
+      "ofertas": 11,
       "mercados": 1
     },
     {
@@ -97,17 +97,17 @@
     },
     {
       "item": "Banana",
-      "ofertas": 4,
-      "mercados": 1
-    },
-    {
-      "item": "Maçã",
       "ofertas": 5,
       "mercados": 1
     },
     {
+      "item": "Maçã",
+      "ofertas": 6,
+      "mercados": 1
+    },
+    {
       "item": "Laranja",
-      "ofertas": 9,
+      "ofertas": 12,
       "mercados": 1
     },
     {
@@ -157,7 +157,7 @@
     },
     {
       "item": "Aveia",
-      "ofertas": 3,
+      "ofertas": 5,
       "mercados": 1
     },
     {
