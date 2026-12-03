@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-02T23:11:36+00:00",
-  "data_referencia": "2026-12-02",
-  "ofertas_validadas": 540,
-  "produtos_distintos_total": 521,
+  "gerado_em_utc": "2026-12-03T11:44:30+00:00",
+  "data_referencia": "2026-12-03",
+  "ofertas_validadas": 512,
+  "produtos_distintos_total": 493,
   "mercados_com_precos": 4,
-  "comparacoes_possiveis_por_cidade": 6,
+  "comparacoes_possiveis_por_cidade": 5,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 521,
-      "produtos_comparaveis": 6,
-      "ofertas": 540,
+      "produtos_distintos": 493,
+      "produtos_comparaveis": 5,
+      "ofertas": 512,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 139
+          "skus": 128
         },
         {
           "nome": "Extra Mercado (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 387
+          "skus": 369
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 389
+      "ofertas": 371
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 144
+      "ofertas": 134
     },
     {
       "nome": "Extra Mercado (online)",
@@ -54,7 +54,7 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 242
+      "ofertas": 215
     },
     {
       "nome": "Carnes",
@@ -62,11 +62,11 @@
     },
     {
       "nome": "Bebidas",
-      "ofertas": 79
+      "ofertas": 85
     },
     {
       "nome": "Laticínios",
-      "ofertas": 51
+      "ofertas": 50
     },
     {
       "nome": "Hortifruti",
@@ -74,11 +74,11 @@
     },
     {
       "nome": "Higiene",
-      "ofertas": 18
+      "ofertas": 13
     },
     {
       "nome": "Limpeza",
-      "ofertas": 13
+      "ofertas": 12
     }
   ],
   "registros_rejeitados": 0,

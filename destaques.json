@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-02T23:11:36+00:00",
-  "data_referencia": "2026-12-02",
+  "gerado_em_utc": "2026-12-03T11:44:31+00:00",
+  "data_referencia": "2026-12-03",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -18,7 +18,24 @@
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 11.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-02"
+      "atualizado": "2026-12-03"
+    },
+    {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 9.89,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "preco_maior": 13.18,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "diferenca": 3.29,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-03"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -47,12 +64,12 @@
       "preco_menor": 7.99,
       "mercado_menor": "Carrefour (online)",
       "link_menor": "https://mercado.carrefour.com.br/produto/feijao-carioca-camil-1kg-2927",
-      "preco_maior": 10.49,
-      "mercado_maior": "Pão de Açúcar (online)",
-      "link_maior": "https://www.paodeacucar.com/produto/9461/feijao-carioca-tipo-1-camil-pacote-1kg",
-      "diferenca": 2.5,
+      "preco_maior": 10.66,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
+      "diferenca": 2.67,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-02"
+      "atualizado": "2026-12-03"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
@@ -70,46 +87,12 @@
       "diferenca": 2.1,
       "quantidade_mercados": 4,
       "atualizado": "2026-12-02"
-    },
-    {
-      "sku": "agua mineral sem gas|minalba|volume|1500",
-      "cidade": "São Paulo / SP",
-      "produto": "Água Mineral sem Gás",
-      "marca": "Minalba",
-      "tamanho": "1.5",
-      "unidade": "l",
-      "preco_menor": 2.79,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/agua-mineral-sem-gas-minalba-15-litros-3517",
-      "preco_maior": 3.84,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-mineral-sem-gas-minalba-15-litros/1000023545",
-      "diferenca": 1.05,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-11-30"
-    },
-    {
-      "sku": "arroz branco|camil|massa|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "2",
-      "unidade": "kg",
-      "preco_menor": 8.99,
-      "mercado_menor": "Sonda (online)",
-      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
-      "preco_maior": 9.89,
-      "mercado_maior": "Carrefour (online)",
-      "link_maior": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
-      "diferenca": 0.9,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-02"
     }
   ],
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 6
+      "comparacoes_com_diferenca": 5
     }
   ],
   "ofertas_rejeitadas": 0,
