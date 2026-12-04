@@ -1,12 +1,12 @@
 {
-  "gerado_em_utc": "2026-12-03T23:05:43+00:00",
+  "gerado_em_utc": "2026-12-04T10:32:22+00:00",
   "redes_candidatas": 6,
-  "novos_links_descobertos": 3,
+  "novos_links_descobertos": 9,
   "paginas_listagem_consultadas": 14,
   "paginas_produto_consultadas": 78,
-  "ofertas_na_lista": 0,
-  "ofertas_na_pagina": 68,
-  "precos_ativos_total": 529,
+  "ofertas_na_lista": 6,
+  "ofertas_na_pagina": 52,
+  "precos_ativos_total": 498,
   "redes": {
     "extra": {
       "nome": "Extra Mercado (online)",
@@ -17,8 +17,8 @@
     },
     "carrefour": {
       "nome": "Carrefour (online)",
-      "urls_descobertas": 546,
-      "precos_validos": 128,
+      "urls_descobertas": 555,
+      "precos_validos": 133,
       "estado": "com preços confirmados",
       "localizacao_exigida": false
     },
@@ -52,17 +52,32 @@
     }
   },
   "avisos": [
-    "listagem mambo: HTTPError: HTTP Error 404: Not Found",
-    "produto extra: ValueError: Preço indisponível",
     "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
     "produto carrefour: ValueError: Kit ou múltiplas embalagens não comparáveis com segurança",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
     "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
     "produto carrefour: ValueError: Kit ou múltiplas embalagens não comparáveis com segurança",
-    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível"
+    "produto carrefour: ValueError: Kit ou múltiplas embalagens não comparáveis com segurança",
+    "produto carrefour: ValueError: Kit ou múltiplas embalagens não comparáveis com segurança",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found"
   ],
   "nota": "Redes candidatas NÃO são mercados com preços disponíveis. Preços online, sujeitos a loja/CEP. Bloqueio, ausência de preço e estoque desconhecido nunca geram ofertas fictícias."
 }
