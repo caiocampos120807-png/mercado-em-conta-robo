@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-04T10:32:23+00:00",
-  "ofertas_ativas": 502,
-  "produtos_arquivados": 1005,
-  "registrados_antes": 537,
-  "novos_links_confirmados": 37,
+  "atualizado_utc": "2026-12-04T22:13:34+00:00",
+  "ofertas_ativas": 537,
+  "produtos_arquivados": 1040,
+  "registrados_antes": 502,
+  "novos_links_confirmados": 35,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 38,
+      "ofertas": 39,
       "mercados": 4
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 45,
+      "ofertas": 50,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 11,
+      "ofertas": 15,
       "mercados": 1
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 90,
+      "ofertas": 92,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 23,
+      "ofertas": 24,
       "mercados": 2
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 8,
+      "ofertas": 10,
       "mercados": 1
     },
     {
