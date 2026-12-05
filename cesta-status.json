@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-05T10:17:12+00:00",
-  "ofertas_ativas": 497,
-  "produtos_arquivados": 1065,
-  "registrados_antes": 537,
-  "novos_links_confirmados": 25,
+  "atualizado_utc": "2026-12-05T22:09:30+00:00",
+  "ofertas_ativas": 520,
+  "produtos_arquivados": 1084,
+  "registrados_antes": 497,
+  "novos_links_confirmados": 23,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 19,
+      "ofertas": 36,
       "mercados": 1
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "item": "Queijo",
-      "ofertas": 2,
-      "mercados": 1
+      "ofertas": 3,
+      "mercados": 2
     },
     {
       "item": "Iogurte",
@@ -107,12 +107,12 @@
     },
     {
       "item": "Laranja",
-      "ofertas": 14,
+      "ofertas": 16,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 3,
+      "ofertas": 6,
       "mercados": 1
     },
     {
