@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-06T10:15:03+00:00",
-  "ofertas_ativas": 528,
-  "produtos_arquivados": 1128,
-  "registrados_antes": 520,
-  "novos_links_confirmados": 46,
+  "atualizado_utc": "2026-12-06T22:10:54+00:00",
+  "ofertas_ativas": 555,
+  "produtos_arquivados": 1151,
+  "registrados_antes": 528,
+  "novos_links_confirmados": 27,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 38,
+      "ofertas": 39,
       "mercados": 4
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 22,
+      "ofertas": 28,
       "mercados": 3
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 37,
+      "ofertas": 41,
       "mercados": 1
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 92,
+      "ofertas": 93,
       "mercados": 2
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "item": "Laranja",
-      "ofertas": 17,
+      "ofertas": 22,
       "mercados": 1
     },
     {
