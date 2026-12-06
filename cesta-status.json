@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-05T22:09:30+00:00",
-  "ofertas_ativas": 520,
-  "produtos_arquivados": 1084,
-  "registrados_antes": 497,
-  "novos_links_confirmados": 23,
+  "atualizado_utc": "2026-12-06T10:15:03+00:00",
+  "ofertas_ativas": 528,
+  "produtos_arquivados": 1128,
+  "registrados_antes": 520,
+  "novos_links_confirmados": 46,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 50,
+      "ofertas": 49,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 36,
+      "ofertas": 37,
       "mercados": 1
     },
     {
@@ -42,18 +42,23 @@
     },
     {
       "item": "Ovos",
-      "ofertas": 6,
+      "ofertas": 5,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 93,
+      "ofertas": 92,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
       "ofertas": 27,
       "mercados": 2
+    },
+    {
+      "item": "Farinha de trigo",
+      "ofertas": 2,
+      "mercados": 1
     },
     {
       "item": "Molho de tomate",
@@ -72,8 +77,8 @@
     },
     {
       "item": "Iogurte",
-      "ofertas": 3,
-      "mercados": 2
+      "ofertas": 1,
+      "mercados": 1
     },
     {
       "item": "Batata",
@@ -102,12 +107,12 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 12,
+      "ofertas": 14,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 16,
+      "ofertas": 17,
       "mercados": 1
     },
     {

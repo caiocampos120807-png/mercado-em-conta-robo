@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-05T22:09:30+00:00",
-  "data_referencia": "2026-12-05",
+  "gerado_em_utc": "2026-12-06T10:15:03+00:00",
+  "data_referencia": "2026-12-06",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
       "diferenca": 1.59,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-05"
+      "atualizado": "2026-12-06"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -69,7 +69,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-05"
+      "atualizado": "2026-12-06"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
