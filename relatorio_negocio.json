@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-07T10:43:24+00:00",
+  "gerado_em_utc": "2026-12-07T22:26:35+00:00",
   "data_referencia": "2026-12-07",
-  "ofertas_validadas": 547,
-  "produtos_distintos_total": 527,
+  "ofertas_validadas": 600,
+  "produtos_distintos_total": 579,
   "mercados_com_precos": 4,
-  "comparacoes_possiveis_por_cidade": 6,
+  "comparacoes_possiveis_por_cidade": 7,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 527,
-      "produtos_comparaveis": 6,
-      "ofertas": 547,
+      "produtos_distintos": 579,
+      "produtos_comparaveis": 7,
+      "ofertas": 600,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 150
+          "skus": 152
         },
         {
           "nome": "Extra Mercado (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 382
+          "skus": 433
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 384
+      "ofertas": 435
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 157
+      "ofertas": 159
     },
     {
       "nome": "Extra Mercado (online)",
@@ -54,27 +54,27 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 172
+      "ofertas": 182
     },
     {
       "nome": "Bebidas",
-      "ofertas": 136
+      "ofertas": 168
     },
     {
       "nome": "Carnes",
       "ofertas": 116
     },
     {
+      "nome": "Hortifruti",
+      "ofertas": 51
+    },
+    {
       "nome": "Laticínios",
       "ofertas": 51
     },
     {
-      "nome": "Hortifruti",
-      "ofertas": 46
-    },
-    {
       "nome": "Higiene",
-      "ofertas": 14
+      "ofertas": 20
     },
     {
       "nome": "Limpeza",

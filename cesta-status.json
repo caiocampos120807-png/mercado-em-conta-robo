@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-07T10:43:23+00:00",
-  "ofertas_ativas": 547,
-  "produtos_arquivados": 1191,
-  "registrados_antes": 555,
-  "novos_links_confirmados": 42,
+  "atualizado_utc": "2026-12-07T22:26:34+00:00",
+  "ofertas_ativas": 600,
+  "produtos_arquivados": 1241,
+  "registrados_antes": 547,
+  "novos_links_confirmados": 53,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 37,
+      "ofertas": 40,
       "mercados": 3
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 55,
+      "ofertas": 70,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 6,
+      "ofertas": 8,
       "mercados": 2
     },
     {
@@ -107,17 +107,17 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 14,
+      "ofertas": 15,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 22,
+      "ofertas": 30,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 6,
+      "ofertas": 7,
       "mercados": 1
     },
     {
@@ -152,7 +152,7 @@
     },
     {
       "item": "Desodorante",
-      "ofertas": 2,
+      "ofertas": 7,
       "mercados": 1
     },
     {
