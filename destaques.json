@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-08T10:34:20+00:00",
+  "gerado_em_utc": "2026-12-08T22:18:34+00:00",
   "data_referencia": "2026-12-08",
   "comparacoes": [
     {
@@ -17,7 +17,7 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
       "diferenca": 7.99,
-      "quantidade_mercados": 2,
+      "quantidade_mercados": 3,
       "atualizado": "2026-12-08"
     },
     {
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-07"
+      "atualizado": "2026-12-08"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -52,6 +52,23 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
       "diferenca": 1.59,
       "quantidade_mercados": 2,
+      "atualizado": "2026-12-08"
+    },
+    {
+      "sku": "leite integral|parmalat|volume|1000",
+      "cidade": "São Paulo / SP",
+      "produto": "Leite integral",
+      "marca": "Parmalat",
+      "tamanho": "1",
+      "unidade": "l",
+      "preco_menor": 4.99,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-tipo-a-parmalat-1-litro-2051",
+      "preco_maior": 6.29,
+      "mercado_maior": "Pão de Açúcar (online)",
+      "link_maior": "https://www.paodeacucar.com/produto/97827/leite-longa-vida-integral-parmalat-1-litro",
+      "diferenca": 1.3,
+      "quantidade_mercados": 3,
       "atualizado": "2026-12-08"
     },
     {
@@ -72,23 +89,6 @@
       "atualizado": "2026-12-08"
     },
     {
-      "sku": "leite integral|parmalat|volume|1000",
-      "cidade": "São Paulo / SP",
-      "produto": "Leite integral",
-      "marca": "Parmalat",
-      "tamanho": "1",
-      "unidade": "l",
-      "preco_menor": 4.99,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-tipo-a-parmalat-1-litro-2051",
-      "preco_maior": 5.65,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
-      "diferenca": 0.66,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-08"
-    },
-    {
       "sku": "arroz branco|camil|massa|1000",
       "cidade": "São Paulo / SP",
       "produto": "Arroz branco",
@@ -103,7 +103,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 0.2,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-07"
+      "atualizado": "2026-12-08"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",

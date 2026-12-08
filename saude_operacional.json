@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-08T10:34:20+00:00",
+  "gerado_em_utc": "2026-12-08T22:18:34+00:00",
   "data_referencia": "2026-12-08",
   "estado": "operacional",
-  "ofertas_lidas": 600,
-  "ofertas_validas": 600,
+  "ofertas_lidas": 612,
+  "ofertas_validas": 612,
   "ofertas_rejeitadas": 0,
   "motivos_rejeicao": {},
-  "produtos_distintos": 582,
+  "produtos_distintos": 592,
   "redes_ativas": 4,
   "cidades_com_oferta": 1,
   "produtos_comparaveis_mesma_cidade": 7,
@@ -15,37 +15,37 @@
     "São Paulo / SP": 7
   },
   "ofertas_por_data": {
-    "2026-12-06": 60,
-    "2026-12-07": 308,
-    "2026-12-08": 232
+    "2026-12-06": 56,
+    "2026-12-07": 93,
+    "2026-12-08": 463
   },
   "redes": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 436,
+      "ofertas": 441,
       "cidades": 1,
       "preco_mais_recente": "2026-12-08"
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 161,
+      "ofertas": 166,
       "cidades": 1,
       "preco_mais_recente": "2026-12-08"
     },
     {
       "nome": "Extra Mercado (online)",
-      "ofertas": 2,
+      "ofertas": 3,
       "cidades": 1,
-      "preco_mais_recente": "2026-12-07"
+      "preco_mais_recente": "2026-12-08"
     },
     {
       "nome": "Pão de Açúcar (online)",
-      "ofertas": 1,
+      "ofertas": 2,
       "cidades": 1,
       "preco_mais_recente": "2026-12-08"
     }
   ],
-  "queda_vs_anterior_percentual": 0.0,
+  "queda_vs_anterior_percentual": -2.0,
   "avisos": [],
   "nota": "Mede somente cobertura de dados públicos validados. Não mede visitantes, cliques de outros usuários, faturamento, estoque nem autorização comercial de uso."
 }
