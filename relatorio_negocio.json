@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-07T22:26:35+00:00",
-  "data_referencia": "2026-12-07",
+  "gerado_em_utc": "2026-12-08T10:34:20+00:00",
+  "data_referencia": "2026-12-08",
   "ofertas_validadas": 600,
-  "produtos_distintos_total": 579,
+  "produtos_distintos_total": 582,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 7,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 579,
+      "produtos_distintos": 582,
       "produtos_comparaveis": 7,
       "ofertas": 600,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 152
+          "skus": 154
         },
         {
           "nome": "Extra Mercado (online)",
-          "skus": 4
-        },
-        {
-          "nome": "Pão de Açúcar (online)",
           "skus": 2
         },
         {
+          "nome": "Pão de Açúcar (online)",
+          "skus": 1
+        },
+        {
           "nome": "Sonda (online)",
-          "skus": 433
+          "skus": 434
         }
       ]
     }
@@ -36,29 +36,29 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 435
+      "ofertas": 436
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 159
+      "ofertas": 161
     },
     {
       "nome": "Extra Mercado (online)",
-      "ofertas": 4
+      "ofertas": 2
     },
     {
       "nome": "Pão de Açúcar (online)",
-      "ofertas": 2
+      "ofertas": 1
     }
   ],
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 182
+      "ofertas": 174
     },
     {
       "nome": "Bebidas",
-      "ofertas": 168
+      "ofertas": 173
     },
     {
       "nome": "Carnes",
@@ -66,15 +66,15 @@
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 51
+      "ofertas": 55
     },
     {
       "nome": "Laticínios",
-      "ofertas": 51
+      "ofertas": 49
     },
     {
       "nome": "Higiene",
-      "ofertas": 20
+      "ofertas": 21
     },
     {
       "nome": "Limpeza",
