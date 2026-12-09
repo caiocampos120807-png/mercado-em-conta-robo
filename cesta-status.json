@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-09T11:12:20+00:00",
-  "ofertas_ativas": 583,
-  "produtos_arquivados": 1287,
-  "registrados_antes": 612,
-  "novos_links_confirmados": 24,
+  "atualizado_utc": "2026-12-09T22:36:08+00:00",
+  "ofertas_ativas": 602,
+  "produtos_arquivados": 1306,
+  "registrados_antes": 583,
+  "novos_links_confirmados": 19,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -112,7 +112,7 @@
     },
     {
       "item": "Laranja",
-      "ofertas": 35,
+      "ofertas": 39,
       "mercados": 1
     },
     {

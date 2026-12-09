@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-09T11:12:20+00:00",
+  "gerado_em_utc": "2026-12-09T22:36:08+00:00",
   "data_referencia": "2026-12-09",
-  "ofertas_validadas": 583,
-  "produtos_distintos_total": 563,
+  "ofertas_validadas": 602,
+  "produtos_distintos_total": 582,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 7,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 563,
+      "produtos_distintos": 582,
       "produtos_comparaveis": 7,
-      "ofertas": 583,
+      "ofertas": 602,
       "mercados": [
         {
           "nome": "Carrefour (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 418
+          "skus": 437
         }
       ]
     }
@@ -36,7 +36,7 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 420
+      "ofertas": 439
     },
     {
       "nome": "Carrefour (online)",
@@ -53,12 +53,12 @@
   ],
   "categorias": [
     {
-      "nome": "Bebidas",
-      "ofertas": 167
+      "nome": "Mercearia",
+      "ofertas": 173
     },
     {
-      "nome": "Mercearia",
-      "ofertas": 161
+      "nome": "Bebidas",
+      "ofertas": 168
     },
     {
       "nome": "Carnes",
@@ -66,7 +66,7 @@
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 56
+      "ofertas": 62
     },
     {
       "nome": "Laticínios",
