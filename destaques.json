@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-10T11:07:44+00:00",
+  "gerado_em_utc": "2026-12-10T22:39:36+00:00",
   "data_referencia": "2026-12-10",
   "comparacoes": [
     {
@@ -35,7 +35,24 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-09"
+      "atualizado": "2026-12-10"
+    },
+    {
+      "sku": "arroz branco|camil|massa|1000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "1",
+      "unidade": "kg",
+      "preco_menor": 4.79,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-longo-fino-tipo-2-camil-todo-dia-1-kg-88",
+      "preco_maior": 6.59,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
+      "diferenca": 1.8,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-10"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -104,23 +121,6 @@
       "diferenca": 0.3,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-10"
-    },
-    {
-      "sku": "arroz branco|camil|massa|1000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "1",
-      "unidade": "kg",
-      "preco_menor": 4.79,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-longo-fino-tipo-2-camil-todo-dia-1-kg-88",
-      "preco_maior": 4.99,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
-      "diferenca": 0.2,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-09"
     }
   ],
   "cidades": [

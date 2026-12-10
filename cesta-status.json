@@ -1,18 +1,18 @@
 {
-  "atualizado_utc": "2026-12-10T11:07:44+00:00",
-  "ofertas_ativas": 553,
-  "produtos_arquivados": 1314,
-  "registrados_antes": 602,
+  "atualizado_utc": "2026-12-10T22:39:36+00:00",
+  "ofertas_ativas": 563,
+  "produtos_arquivados": 1322,
+  "registrados_antes": 553,
   "novos_links_confirmados": 10,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 42,
+      "ofertas": 43,
       "mercados": 3
     },
     {
       "item": "Feijão",
-      "ofertas": 20,
+      "ofertas": 21,
       "mercados": 4
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 31,
+      "ofertas": 32,
       "mercados": 3
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 77,
+      "ofertas": 83,
       "mercados": 2
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 93,
+      "ofertas": 94,
       "mercados": 2
     },
     {
