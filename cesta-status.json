@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-09T22:36:08+00:00",
-  "ofertas_ativas": 602,
-  "produtos_arquivados": 1306,
-  "registrados_antes": 583,
-  "novos_links_confirmados": 19,
+  "atualizado_utc": "2026-12-10T11:07:44+00:00",
+  "ofertas_ativas": 553,
+  "produtos_arquivados": 1314,
+  "registrados_antes": 602,
+  "novos_links_confirmados": 10,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 41,
+      "ofertas": 42,
       "mercados": 3
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 30,
+      "ofertas": 31,
       "mercados": 3
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "item": "Ovos",
-      "ofertas": 5,
+      "ofertas": 6,
       "mercados": 1
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 15,
+      "ofertas": 16,
       "mercados": 1
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {
@@ -147,22 +147,12 @@
     },
     {
       "item": "Shampoo",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Desodorante",
       "ofertas": 7,
-      "mercados": 1
-    },
-    {
-      "item": "Biscoito",
-      "ofertas": 2,
-      "mercados": 1
-    },
-    {
-      "item": "Aveia",
-      "ofertas": 13,
       "mercados": 1
     },
     {
