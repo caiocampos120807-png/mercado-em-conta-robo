@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-10T22:39:36+00:00",
-  "data_referencia": "2026-12-10",
-  "ofertas_validadas": 563,
-  "produtos_distintos_total": 542,
+  "gerado_em_utc": "2026-12-11T11:05:37+00:00",
+  "data_referencia": "2026-12-11",
+  "ofertas_validadas": 553,
+  "produtos_distintos_total": 534,
   "mercados_com_precos": 4,
-  "comparacoes_possiveis_por_cidade": 7,
+  "comparacoes_possiveis_por_cidade": 6,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 542,
-      "produtos_comparaveis": 7,
-      "ofertas": 563,
+      "produtos_distintos": 534,
+      "produtos_comparaveis": 6,
+      "ofertas": 553,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 158
+          "skus": 148
         },
         {
           "nome": "Extra Mercado (online)",
-          "skus": 3
+          "skus": 2
         },
         {
           "nome": "Pão de Açúcar (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 390
+          "skus": 391
         }
       ]
     }
@@ -36,15 +36,15 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 392
+      "ofertas": 393
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 166
+      "ofertas": 156
     },
     {
       "nome": "Extra Mercado (online)",
-      "ofertas": 3
+      "ofertas": 2
     },
     {
       "nome": "Pão de Açúcar (online)",
@@ -58,23 +58,23 @@
     },
     {
       "nome": "Bebidas",
-      "ofertas": 142
+      "ofertas": 139
     },
     {
       "nome": "Carnes",
-      "ofertas": 118
+      "ofertas": 112
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 62
+      "ofertas": 63
     },
     {
       "nome": "Laticínios",
-      "ofertas": 53
+      "ofertas": 52
     },
     {
       "nome": "Higiene",
-      "ofertas": 19
+      "ofertas": 18
     },
     {
       "nome": "Limpeza",

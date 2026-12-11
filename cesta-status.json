@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-12-10T22:39:36+00:00",
-  "ofertas_ativas": 563,
-  "produtos_arquivados": 1322,
-  "registrados_antes": 553,
-  "novos_links_confirmados": 10,
+  "atualizado_utc": "2026-12-11T11:05:37+00:00",
+  "ofertas_ativas": 553,
+  "produtos_arquivados": 1335,
+  "registrados_antes": 563,
+  "novos_links_confirmados": 15,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 43,
-      "mercados": 3
+      "ofertas": 41,
+      "mercados": 2
     },
     {
       "item": "Feijão",
@@ -17,12 +17,12 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 48,
+      "ofertas": 47,
       "mercados": 3
     },
     {
       "item": "Café",
-      "ofertas": 32,
+      "ofertas": 33,
       "mercados": 3
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 83,
+      "ofertas": 88,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 8,
+      "ofertas": 7,
       "mercados": 2
     },
     {
@@ -47,18 +47,13 @@
     },
     {
       "item": "Frango",
-      "ofertas": 94,
+      "ofertas": 90,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 28,
+      "ofertas": 25,
       "mercados": 2
-    },
-    {
-      "item": "Farinha de trigo",
-      "ofertas": 2,
-      "mercados": 1
     },
     {
       "item": "Molho de tomate",
@@ -107,17 +102,17 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 16,
+      "ofertas": 17,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 39,
+      "ofertas": 40,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 5,
+      "ofertas": 4,
       "mercados": 1
     },
     {
