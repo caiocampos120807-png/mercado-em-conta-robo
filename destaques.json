@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-11T11:05:37+00:00",
+  "gerado_em_utc": "2026-12-11T22:30:19+00:00",
   "data_referencia": "2026-12-11",
   "comparacoes": [
     {
@@ -17,7 +17,7 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
       "diferenca": 7.99,
-      "quantidade_mercados": 2,
+      "quantidade_mercados": 3,
       "atualizado": "2026-12-11"
     },
     {
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-10"
+      "atualizado": "2026-12-11"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -52,7 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 1.8,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-10"
+      "atualizado": "2026-12-11"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",

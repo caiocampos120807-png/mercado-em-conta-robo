@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-12-11T11:05:37+00:00",
-  "ofertas_ativas": 553,
-  "produtos_arquivados": 1335,
-  "registrados_antes": 563,
-  "novos_links_confirmados": 15,
+  "atualizado_utc": "2026-12-11T22:30:19+00:00",
+  "ofertas_ativas": 560,
+  "produtos_arquivados": 1340,
+  "registrados_antes": 553,
+  "novos_links_confirmados": 7,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 41,
-      "mercados": 2
+      "ofertas": 42,
+      "mercados": 3
     },
     {
       "item": "Feijão",
@@ -102,17 +102,17 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 17,
+      "ofertas": 18,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 40,
+      "ofertas": 44,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {
