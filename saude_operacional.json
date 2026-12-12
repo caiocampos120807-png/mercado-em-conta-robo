@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-12T10:45:53+00:00",
+  "gerado_em_utc": "2026-12-12T22:38:12+00:00",
   "data_referencia": "2026-12-12",
   "estado": "operacional",
-  "ofertas_lidas": 503,
-  "ofertas_validas": 503,
+  "ofertas_lidas": 521,
+  "ofertas_validas": 521,
   "ofertas_rejeitadas": 0,
   "motivos_rejeicao": {},
-  "produtos_distintos": 483,
+  "produtos_distintos": 501,
   "redes_ativas": 4,
   "cidades_com_oferta": 1,
   "produtos_comparaveis_mesma_cidade": 6,
@@ -15,20 +15,20 @@
     "São Paulo / SP": 6
   },
   "ofertas_por_data": {
-    "2026-12-10": 30,
-    "2026-12-11": 254,
-    "2026-12-12": 219
+    "2026-12-10": 29,
+    "2026-12-11": 38,
+    "2026-12-12": 454
   },
   "redes": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 342,
+      "ofertas": 348,
       "cidades": 1,
       "preco_mais_recente": "2026-12-12"
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 156,
+      "ofertas": 168,
       "cidades": 1,
       "preco_mais_recente": "2026-12-12"
     },
@@ -45,7 +45,7 @@
       "preco_mais_recente": "2026-12-12"
     }
   ],
-  "queda_vs_anterior_percentual": 10.2,
+  "queda_vs_anterior_percentual": -3.6,
   "avisos": [],
   "nota": "Mede somente cobertura de dados públicos validados. Não mede visitantes, cliques de outros usuários, faturamento, estoque nem autorização comercial de uso."
 }
