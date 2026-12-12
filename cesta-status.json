@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-11T22:30:19+00:00",
-  "ofertas_ativas": 560,
-  "produtos_arquivados": 1340,
-  "registrados_antes": 553,
-  "novos_links_confirmados": 7,
+  "atualizado_utc": "2026-12-12T10:45:52+00:00",
+  "ofertas_ativas": 503,
+  "produtos_arquivados": 1344,
+  "registrados_antes": 560,
+  "novos_links_confirmados": 12,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 42,
+      "ofertas": 40,
       "mercados": 3
     },
     {
@@ -37,23 +37,28 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 7,
+      "ofertas": 6,
       "mercados": 2
     },
     {
       "item": "Ovos",
-      "ofertas": 6,
+      "ofertas": 4,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 90,
+      "ofertas": 92,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 25,
+      "ofertas": 26,
       "mercados": 2
+    },
+    {
+      "item": "Farinha de trigo",
+      "ofertas": 1,
+      "mercados": 1
     },
     {
       "item": "Molho de tomate",
@@ -102,12 +107,12 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 18,
+      "ofertas": 20,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 44,
+      "ofertas": 45,
       "mercados": 1
     },
     {
@@ -152,7 +157,7 @@
     },
     {
       "item": "Água mineral",
-      "ofertas": 41,
+      "ofertas": 21,
       "mercados": 1
     }
   ],

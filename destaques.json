@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-11T22:30:19+00:00",
-  "data_referencia": "2026-12-11",
+  "gerado_em_utc": "2026-12-12T10:45:53+00:00",
+  "data_referencia": "2026-12-12",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -18,7 +18,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
       "diferenca": 7.99,
       "quantidade_mercados": 3,
-      "atualizado": "2026-12-11"
+      "atualizado": "2026-12-12"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -86,7 +86,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-11"
+      "atualizado": "2026-12-12"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",
@@ -103,7 +103,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
       "diferenca": 0.3,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-11"
+      "atualizado": "2026-12-12"
     }
   ],
   "cidades": [
