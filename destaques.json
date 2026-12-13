@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-12T22:38:12+00:00",
-  "data_referencia": "2026-12-12",
+  "gerado_em_utc": "2026-12-13T10:51:31+00:00",
+  "data_referencia": "2026-12-13",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -18,7 +18,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-5kg/1000001195",
       "diferenca": 7.99,
       "quantidade_mercados": 3,
-      "atualizado": "2026-12-12"
+      "atualizado": "2026-12-13"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -36,6 +36,23 @@
       "diferenca": 1.8,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-12"
+    },
+    {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 11.59,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "preco_maior": 13.18,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "diferenca": 1.59,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-13"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -86,7 +103,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-12"
+      "atualizado": "2026-12-13"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",
@@ -103,13 +120,13 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
       "diferenca": 0.3,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-12"
+      "atualizado": "2026-12-13"
     }
   ],
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 6
+      "comparacoes_com_diferenca": 7
     }
   ],
   "ofertas_rejeitadas": 0,

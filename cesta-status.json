@@ -1,18 +1,18 @@
 {
-  "atualizado_utc": "2026-12-12T22:38:12+00:00",
-  "ofertas_ativas": 521,
-  "produtos_arquivados": 1352,
-  "registrados_antes": 503,
-  "novos_links_confirmados": 18,
+  "atualizado_utc": "2026-12-13T10:51:31+00:00",
+  "ofertas_ativas": 524,
+  "produtos_arquivados": 1376,
+  "registrados_antes": 521,
+  "novos_links_confirmados": 28,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 40,
+      "ofertas": 42,
       "mercados": 3
     },
     {
       "item": "Feijão",
-      "ofertas": 21,
+      "ofertas": 20,
       "mercados": 4
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 33,
+      "ofertas": 34,
       "mercados": 3
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 94,
+      "ofertas": 93,
       "mercados": 2
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "item": "Batata",
-      "ofertas": 1,
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -107,17 +107,17 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 24,
+      "ofertas": 31,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 47,
+      "ofertas": 49,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 5,
+      "ofertas": 4,
       "mercados": 1
     },
     {
@@ -128,11 +128,6 @@
     {
       "item": "Desinfetante",
       "ofertas": 3,
-      "mercados": 1
-    },
-    {
-      "item": "Amaciante",
-      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -147,7 +142,7 @@
     },
     {
       "item": "Shampoo",
-      "ofertas": 3,
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -156,8 +151,13 @@
       "mercados": 1
     },
     {
+      "item": "Aveia",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
       "item": "Água mineral",
-      "ofertas": 21,
+      "ofertas": 4,
       "mercados": 1
     }
   ],
