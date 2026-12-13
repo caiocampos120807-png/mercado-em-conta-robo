@@ -1,8 +1,8 @@
 {
-  "atualizado_utc": "2026-12-13T10:51:31+00:00",
-  "ofertas_ativas": 524,
-  "produtos_arquivados": 1376,
-  "registrados_antes": 521,
+  "atualizado_utc": "2026-12-13T22:33:53+00:00",
+  "ofertas_ativas": 552,
+  "produtos_arquivados": 1402,
+  "registrados_antes": 524,
   "novos_links_confirmados": 28,
   "prioridades_familia_4": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 20,
+      "ofertas": 21,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 88,
+      "ofertas": 89,
       "mercados": 2
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 93,
+      "ofertas": 106,
       "mercados": 2
     },
     {
@@ -107,12 +107,12 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 31,
+      "ofertas": 33,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 49,
+      "ofertas": 52,
       "mercados": 1
     },
     {
