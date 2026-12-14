@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-12-13T22:33:53+00:00",
-  "ofertas_ativas": 552,
-  "produtos_arquivados": 1402,
-  "registrados_antes": 524,
-  "novos_links_confirmados": 28,
+  "atualizado_utc": "2026-12-14T11:14:47+00:00",
+  "ofertas_ativas": 584,
+  "produtos_arquivados": 1448,
+  "registrados_antes": 552,
+  "novos_links_confirmados": 48,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
       "ofertas": 42,
-      "mercados": 3
+      "mercados": 2
     },
     {
       "item": "Feijão",
@@ -17,12 +17,12 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 48,
+      "ofertas": 47,
       "mercados": 3
     },
     {
       "item": "Café",
-      "ofertas": 34,
+      "ofertas": 36,
       "mercados": 3
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 89,
+      "ofertas": 90,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 8,
+      "ofertas": 11,
       "mercados": 2
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 106,
+      "ofertas": 118,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 27,
+      "ofertas": 25,
       "mercados": 2
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "item": "Molho de tomate",
-      "ofertas": 1,
+      "ofertas": 2,
       "mercados": 1
     },
     {
       "item": "Manteiga ou margarina",
-      "ofertas": 1,
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -92,12 +92,12 @@
     },
     {
       "item": "Tomate",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Alho",
-      "ofertas": 3,
+      "ofertas": 4,
       "mercados": 1
     },
     {
@@ -112,13 +112,13 @@
     },
     {
       "item": "Laranja",
-      "ofertas": 52,
+      "ofertas": 54,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
       "ofertas": 4,
-      "mercados": 1
+      "mercados": 2
     },
     {
       "item": "Água sanitária",
@@ -127,7 +127,7 @@
     },
     {
       "item": "Desinfetante",
-      "ofertas": 3,
+      "ofertas": 4,
       "mercados": 1
     },
     {
@@ -153,11 +153,6 @@
     {
       "item": "Aveia",
       "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Água mineral",
-      "ofertas": 4,
       "mercados": 1
     }
   ],

@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-13T22:33:53+00:00",
-  "data_referencia": "2026-12-13",
-  "ofertas_validadas": 552,
-  "produtos_distintos_total": 531,
+  "gerado_em_utc": "2026-12-14T11:14:47+00:00",
+  "data_referencia": "2026-12-14",
+  "ofertas_validadas": 584,
+  "produtos_distintos_total": 565,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 7,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 531,
+      "produtos_distintos": 565,
       "produtos_comparaveis": 7,
-      "ofertas": 552,
+      "ofertas": 584,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 160
+          "skus": 151
         },
         {
           "nome": "Extra Mercado (online)",
-          "skus": 3
+          "skus": 2
         },
         {
           "nome": "Pão de Açúcar (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 377
+          "skus": 420
         }
       ]
     }
@@ -36,15 +36,15 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 379
+      "ofertas": 422
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 168
+      "ofertas": 158
     },
     {
       "nome": "Extra Mercado (online)",
-      "ofertas": 3
+      "ofertas": 2
     },
     {
       "nome": "Pão de Açúcar (online)",
@@ -53,24 +53,24 @@
   ],
   "categorias": [
     {
+      "nome": "Carnes",
+      "ofertas": 150
+    },
+    {
       "nome": "Mercearia",
       "ofertas": 149
     },
     {
-      "nome": "Carnes",
-      "ofertas": 129
-    },
-    {
       "nome": "Bebidas",
-      "ofertas": 125
+      "ofertas": 126
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 67
+      "ofertas": 72
     },
     {
       "nome": "Laticínios",
-      "ofertas": 54
+      "ofertas": 58
     },
     {
       "nome": "Higiene",
@@ -78,7 +78,7 @@
     },
     {
       "nome": "Limpeza",
-      "ofertas": 11
+      "ofertas": 12
     }
   ],
   "registros_rejeitados": 0,
