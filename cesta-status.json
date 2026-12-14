@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-14T11:14:47+00:00",
-  "ofertas_ativas": 584,
-  "produtos_arquivados": 1448,
-  "registrados_antes": 552,
-  "novos_links_confirmados": 48,
+  "atualizado_utc": "2026-12-14T22:37:58+00:00",
+  "ofertas_ativas": 598,
+  "produtos_arquivados": 1460,
+  "registrados_antes": 584,
+  "novos_links_confirmados": 14,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 118,
+      "ofertas": 124,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 25,
+      "ofertas": 26,
       "mercados": 2
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "item": "Batata",
-      "ofertas": 2,
+      "ofertas": 6,
       "mercados": 1
     },
     {
