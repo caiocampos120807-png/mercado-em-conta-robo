@@ -1,24 +1,24 @@
 {
-  "atualizado_utc": "2026-12-14T22:37:58+00:00",
-  "ofertas_ativas": 598,
-  "produtos_arquivados": 1460,
-  "registrados_antes": 584,
-  "novos_links_confirmados": 14,
+  "atualizado_utc": "2026-12-15T11:08:52+00:00",
+  "ofertas_ativas": 601,
+  "produtos_arquivados": 1475,
+  "registrados_antes": 598,
+  "novos_links_confirmados": 19,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
       "ofertas": 42,
-      "mercados": 2
+      "mercados": 3
     },
     {
       "item": "Feijão",
-      "ofertas": 21,
+      "ofertas": 20,
       "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 47,
-      "mercados": 3
+      "ofertas": 48,
+      "mercados": 4
     },
     {
       "item": "Café",
@@ -37,22 +37,22 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 11,
+      "ofertas": 9,
       "mercados": 2
     },
     {
       "item": "Ovos",
-      "ofertas": 8,
+      "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 124,
+      "ofertas": 123,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 26,
+      "ofertas": 25,
       "mercados": 2
     },
     {
@@ -66,28 +66,33 @@
       "mercados": 1
     },
     {
+      "item": "Pão de forma",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
       "item": "Manteiga ou margarina",
       "ofertas": 2,
       "mercados": 1
     },
     {
       "item": "Queijo",
-      "ofertas": 3,
+      "ofertas": 4,
       "mercados": 2
     },
     {
       "item": "Iogurte",
-      "ofertas": 2,
+      "ofertas": 1,
       "mercados": 1
     },
     {
       "item": "Batata",
-      "ofertas": 6,
+      "ofertas": 13,
       "mercados": 1
     },
     {
       "item": "Cebola",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {
@@ -117,7 +122,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 2
     },
     {
@@ -142,7 +147,7 @@
     },
     {
       "item": "Shampoo",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {
