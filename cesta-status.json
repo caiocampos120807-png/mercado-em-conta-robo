@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-16T10:13:09+00:00",
-  "ofertas_ativas": 615,
-  "produtos_arquivados": 1506,
-  "registrados_antes": 620,
-  "novos_links_confirmados": 23,
+  "atualizado_utc": "2026-12-16T22:01:56+00:00",
+  "ofertas_ativas": 641,
+  "produtos_arquivados": 1528,
+  "registrados_antes": 615,
+  "novos_links_confirmados": 26,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -42,12 +42,12 @@
     },
     {
       "item": "Ovos",
-      "ofertas": 5,
+      "ofertas": 6,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 126,
+      "ofertas": 127,
       "mercados": 2
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "item": "Batata",
-      "ofertas": 13,
+      "ofertas": 14,
       "mercados": 1
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 3,
+      "ofertas": 5,
       "mercados": 2
     },
     {
