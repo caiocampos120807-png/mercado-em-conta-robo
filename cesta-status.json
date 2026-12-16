@@ -1,14 +1,14 @@
 {
-  "atualizado_utc": "2026-12-15T22:39:30+00:00",
-  "ofertas_ativas": 620,
-  "produtos_arquivados": 1490,
-  "registrados_antes": 601,
-  "novos_links_confirmados": 19,
+  "atualizado_utc": "2026-12-16T10:13:09+00:00",
+  "ofertas_ativas": 615,
+  "produtos_arquivados": 1506,
+  "registrados_antes": 620,
+  "novos_links_confirmados": 23,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
       "ofertas": 43,
-      "mercados": 3
+      "mercados": 4
     },
     {
       "item": "Feijão",
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 48,
+      "ofertas": 49,
       "mercados": 4
     },
     {
@@ -37,17 +37,17 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 9,
+      "ofertas": 11,
       "mercados": 2
     },
     {
       "item": "Ovos",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 127,
+      "ofertas": 126,
       "mercados": 2
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 5,
+      "ofertas": 3,
       "mercados": 2
     },
     {
@@ -153,11 +153,6 @@
     {
       "item": "Desodorante",
       "ofertas": 7,
-      "mercados": 1
-    },
-    {
-      "item": "Aveia",
-      "ofertas": 1,
       "mercados": 1
     }
   ],

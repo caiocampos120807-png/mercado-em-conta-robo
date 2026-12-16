@@ -1,12 +1,12 @@
 {
-  "gerado_em_utc": "2026-12-15T22:39:30+00:00",
+  "gerado_em_utc": "2026-12-16T10:13:09+00:00",
   "redes_candidatas": 6,
-  "novos_links_descobertos": 6,
+  "novos_links_descobertos": 0,
   "paginas_listagem_consultadas": 14,
   "paginas_produto_consultadas": 78,
-  "ofertas_na_lista": 0,
-  "ofertas_na_pagina": 67,
-  "precos_ativos_total": 617,
+  "ofertas_na_lista": 13,
+  "ofertas_na_pagina": 60,
+  "precos_ativos_total": 610,
   "redes": {
     "extra": {
       "nome": "Extra Mercado (online)",
@@ -18,7 +18,7 @@
     "carrefour": {
       "nome": "Carrefour (online)",
       "urls_descobertas": 738,
-      "precos_validos": 152,
+      "precos_validos": 154,
       "estado": "com preços confirmados",
       "localizacao_exigida": false
     },
@@ -52,17 +52,23 @@
     }
   },
   "avisos": [
-    "listagem mambo: HTTPError: HTTP Error 404: Not Found",
-    "listagem atacadao: ValueError: Redirecionamento para URL diferente, sem confirmação",
+    "listagem paguemenos: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Kit ou múltiplas embalagens não comparáveis com segurança",
+    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
+    "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
     "produto carrefour: ValueError: Embalagem ambígua (nenhuma ou várias quantidades)",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
-    "produto carrefour: HTTPError: HTTP Error 404: Not Found",
+    "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
     "produto carrefour: ValueError: Oferta JSON-LD sem título do produto visível",
     "produto carrefour: HTTPError: HTTP Error 404: Not Found"
   ],
