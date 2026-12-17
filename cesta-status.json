@@ -1,28 +1,28 @@
 {
-  "atualizado_utc": "2026-12-17T10:09:39+00:00",
-  "ofertas_ativas": 601,
-  "produtos_arquivados": 1545,
-  "registrados_antes": 641,
-  "novos_links_confirmados": 17,
+  "atualizado_utc": "2026-12-17T22:01:23+00:00",
+  "ofertas_ativas": 622,
+  "produtos_arquivados": 1560,
+  "registrados_antes": 601,
+  "novos_links_confirmados": 21,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 44,
+      "ofertas": 46,
       "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 21,
+      "ofertas": 22,
       "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 49,
+      "ofertas": 52,
       "mercados": 4
     },
     {
       "item": "Café",
-      "ofertas": 36,
+      "ofertas": 38,
       "mercados": 3
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 90,
+      "ofertas": 94,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 11,
+      "ofertas": 12,
       "mercados": 2
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 126,
+      "ofertas": 129,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 22,
+      "ofertas": 23,
       "mercados": 2
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 4,
+      "ofertas": 6,
       "mercados": 2
     },
     {
