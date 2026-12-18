@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-17T22:01:23+00:00",
-  "data_referencia": "2026-12-17",
+  "gerado_em_utc": "2026-12-18T10:08:36+00:00",
+  "data_referencia": "2026-12-18",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -21,23 +21,6 @@
       "atualizado": "2026-12-17"
     },
     {
-      "sku": "arroz branco|camil|massa|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "2",
-      "unidade": "kg",
-      "preco_menor": 9.89,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
-      "preco_maior": 13.18,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
-      "diferenca": 3.29,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-17"
-    },
-    {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
       "cidade": "São Paulo / SP",
       "produto": "Água Sanitária Super Candida",
@@ -52,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-16"
+      "atualizado": "2026-12-17"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -61,15 +44,32 @@
       "marca": "Camil",
       "tamanho": "1",
       "unidade": "kg",
-      "preco_menor": 4.49,
+      "preco_menor": 4.79,
       "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-1kg-15310",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-longo-fino-tipo-2-camil-todo-dia-1-kg-88",
       "preco_maior": 6.59,
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
-      "diferenca": 2.1,
+      "diferenca": 1.8,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-17"
+    },
+    {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 11.59,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "preco_maior": 13.18,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "diferenca": 1.59,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -86,7 +86,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "creme de leite|nestle|massa|300",
@@ -137,7 +137,7 @@
       "link_maior": "https://mercado.carrefour.com.br/produto/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-312793645",
       "diferenca": 0.3,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     }
   ],
   "cidades": [
