@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-18T10:08:36+00:00",
+  "gerado_em_utc": "2026-12-18T21:58:15+00:00",
   "data_referencia": "2026-12-18",
   "comparacoes": [
     {
@@ -10,15 +10,15 @@
       "marca": "Camil",
       "tamanho": "5",
       "unidade": "kg",
-      "preco_menor": 21.19,
+      "preco_menor": 24.99,
       "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-kg-1970",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
       "preco_maior": 32.99,
       "mercado_maior": "Pão de Açúcar (online)",
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
-      "diferenca": 11.8,
+      "diferenca": 8.0,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600",
       "diferenca": 2.79,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -52,7 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 1.8,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -103,7 +103,7 @@
       "link_maior": "https://mercado.carrefour.com.br/produto/creme-de-leite-nestle-300g-4707",
       "diferenca": 0.8,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "leite integral|parmalat|volume|1000",
@@ -120,7 +120,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
       "diferenca": 0.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-17"
+      "atualizado": "2026-12-18"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",

@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-18T10:08:36+00:00",
-  "ofertas_ativas": 588,
-  "produtos_arquivados": 1583,
-  "registrados_antes": 622,
-  "novos_links_confirmados": 30,
+  "atualizado_utc": "2026-12-18T21:58:15+00:00",
+  "ofertas_ativas": 621,
+  "produtos_arquivados": 1611,
+  "registrados_antes": 588,
+  "novos_links_confirmados": 33,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 47,
+      "ofertas": 50,
       "mercados": 4
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 94,
+      "ofertas": 95,
       "mercados": 2
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 125,
+      "ofertas": 134,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 22,
+      "ofertas": 26,
       "mercados": 2
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "item": "Alho",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {

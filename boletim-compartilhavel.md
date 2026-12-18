@@ -8,7 +8,7 @@ A diferença de preço **não é** desconto ou economia realizada.
 
 ## São Paulo / SP
 
-- Arroz branco Camil 5kg: R$ 21.19 em Carrefour (online); R$ 32.99 em Pão de Açúcar (online). Diferença R$ 11.80. Fontes: https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-kg-1970 | https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg
+- Arroz branco Camil 5kg: R$ 24.99 em Carrefour (online); R$ 32.99 em Pão de Açúcar (online). Diferença R$ 8.00. Fontes: https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970 | https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg
 - Água Sanitária Super Candida Marca não identificada 2l: R$ 7.09 em Carrefour (online); R$ 9.88 em Sonda (online). Diferença R$ 2.79. Fontes: https://mercado.carrefour.com.br/produto/agua-sanitaria-super-candida-2l-34 | https://www.sondadelivery.com.br/delivery/produto/agua-sanitaria-super-candida-2-litros/1000019600
 - Arroz branco Camil 1kg: R$ 4.79 em Carrefour (online); R$ 6.59 em Sonda (online). Diferença R$ 1.80. Fontes: https://mercado.carrefour.com.br/produto/arroz-branco-longo-fino-tipo-2-camil-todo-dia-1-kg-88 | https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137
 - Arroz branco Camil 2kg: R$ 11.59 em Carrefour (online); R$ 13.18 em Sonda (online). Diferença R$ 1.59. Fontes: https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936 | https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424
