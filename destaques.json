@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-18T21:58:15+00:00",
-  "data_referencia": "2026-12-18",
+  "gerado_em_utc": "2026-12-19T15:13:16+00:00",
+  "data_referencia": "2026-12-19",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -18,7 +18,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 8.0,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-18"
+      "atualizado": "2026-12-19"
     },
     {
       "sku": "agua sanitaria super candida|marca nao identificada|volume|2000",
@@ -69,7 +69,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
       "diferenca": 1.59,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-18"
+      "atualizado": "2026-12-19"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -86,7 +86,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-18"
+      "atualizado": "2026-12-19"
     },
     {
       "sku": "creme de leite|nestle|massa|300",
@@ -119,7 +119,7 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
       "diferenca": 0.8,
-      "quantidade_mercados": 4,
+      "quantidade_mercados": 3,
       "atualizado": "2026-12-18"
     },
     {
@@ -137,7 +137,7 @@
       "link_maior": "https://mercado.carrefour.com.br/produto/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-312793645",
       "diferenca": 0.3,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-18"
+      "atualizado": "2026-12-19"
     }
   ],
   "cidades": [

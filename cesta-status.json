@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-18T21:58:15+00:00",
-  "ofertas_ativas": 621,
-  "produtos_arquivados": 1611,
-  "registrados_antes": 588,
-  "novos_links_confirmados": 33,
+  "atualizado_utc": "2026-12-19T15:13:16+00:00",
+  "ofertas_ativas": 560,
+  "produtos_arquivados": 1626,
+  "registrados_antes": 621,
+  "novos_links_confirmados": 16,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,13 +12,13 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 22,
+      "ofertas": 24,
       "mercados": 4
     },
     {
       "item": "Leite UHT",
       "ofertas": 52,
-      "mercados": 4
+      "mercados": 3
     },
     {
       "item": "Café",
@@ -32,33 +32,28 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 95,
+      "ofertas": 96,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 10,
-      "mercados": 2
+      "ofertas": 8,
+      "mercados": 1
     },
     {
       "item": "Ovos",
-      "ofertas": 6,
+      "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 134,
+      "ofertas": 132,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
       "ofertas": 26,
       "mercados": 2
-    },
-    {
-      "item": "Farinha de trigo",
-      "ofertas": 1,
-      "mercados": 1
     },
     {
       "item": "Molho de tomate",
@@ -76,18 +71,13 @@
       "mercados": 2
     },
     {
-      "item": "Iogurte",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
       "item": "Batata",
       "ofertas": 15,
       "mercados": 1
     },
     {
       "item": "Cebola",
-      "ofertas": 3,
+      "ofertas": 4,
       "mercados": 1
     },
     {
@@ -97,7 +87,7 @@
     },
     {
       "item": "Alho",
-      "ofertas": 5,
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -107,17 +97,17 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 15,
+      "ofertas": 9,
       "mercados": 1
     },
     {
       "item": "Laranja",
-      "ofertas": 17,
+      "ofertas": 4,
       "mercados": 1
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 5,
+      "ofertas": 3,
       "mercados": 2
     },
     {
@@ -143,11 +133,6 @@
     {
       "item": "Shampoo",
       "ofertas": 3,
-      "mercados": 1
-    },
-    {
-      "item": "Desodorante",
-      "ofertas": 1,
       "mercados": 1
     }
   ],
