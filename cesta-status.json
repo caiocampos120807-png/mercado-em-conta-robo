@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-20T00:06:43+00:00",
-  "ofertas_ativas": 555,
-  "produtos_arquivados": 1639,
-  "registrados_antes": 560,
-  "novos_links_confirmados": 18,
+  "atualizado_utc": "2026-12-20T15:29:17+00:00",
+  "ofertas_ativas": 570,
+  "produtos_arquivados": 1650,
+  "registrados_antes": 555,
+  "novos_links_confirmados": 15,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 37,
+      "ofertas": 38,
       "mercados": 3
     },
     {
@@ -56,6 +56,11 @@
       "mercados": 2
     },
     {
+      "item": "Farinha de trigo",
+      "ofertas": 2,
+      "mercados": 1
+    },
+    {
       "item": "Molho de tomate",
       "ofertas": 2,
       "mercados": 1
@@ -77,7 +82,7 @@
     },
     {
       "item": "Cebola",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {
@@ -97,7 +102,7 @@
     },
     {
       "item": "Maçã",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {

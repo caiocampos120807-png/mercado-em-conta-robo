@@ -1,16 +1,16 @@
 {
-  "urls_catalogo": 2728,
-  "paginas_listagem": 1072,
+  "urls_catalogo": 2736,
+  "paginas_listagem": 1075,
   "schema": 1,
-  "gerado_em_utc": "2026-12-20T00:06:43+00:00",
+  "gerado_em_utc": "2026-12-20T15:29:17+00:00",
   "data_referencia": "2026-12-20",
-  "ofertas_ativas": 555,
-  "produtos_distintos": 532,
+  "ofertas_ativas": 570,
+  "produtos_distintos": 547,
   "produtos_em_2_ou_mais_mercados": 8,
   "supermercados": 4,
-  "marcas": 48,
+  "marcas": 49,
   "ofertas_rejeitadas": 0,
   "motivos_rejeicao": {},
-  "observacoes_historicas": 13396,
+  "observacoes_historicas": 13641,
   "nota": "Preços de páginas públicas, sujeitos a CEP, entrega, loja e alteração. Comparabilidade por nome/marca/embalagem EXATOS. Ofertas vencidas são omitidas."
 }
