@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-20T15:29:17+00:00",
-  "data_referencia": "2026-12-20",
+  "gerado_em_utc": "2026-12-21T00:38:24+00:00",
+  "data_referencia": "2026-12-21",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -35,7 +35,7 @@
       "link_maior": "https://mercado.carrefour.com.br/produto/creme-de-leite-nestle-300g-4707",
       "diferenca": 2.9,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-20"
+      "atualizado": "2026-12-21"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -52,7 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 1.8,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-19"
+      "atualizado": "2026-12-20"
     },
     {
       "sku": "arroz branco|camil|massa|2000",
@@ -102,8 +102,8 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
       "diferenca": 1.38,
-      "quantidade_mercados": 3,
-      "atualizado": "2026-12-20"
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-21"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -120,7 +120,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.28,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-20"
+      "atualizado": "2026-12-21"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",
