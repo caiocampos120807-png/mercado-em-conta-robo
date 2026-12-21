@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-21T00:38:24+00:00",
+  "gerado_em_utc": "2026-12-21T19:09:47+00:00",
   "data_referencia": "2026-12-21",
   "comparacoes": [
     {
@@ -10,15 +10,32 @@
       "marca": "Camil",
       "tamanho": "5",
       "unidade": "kg",
-      "preco_menor": 24.99,
+      "preco_menor": 21.19,
       "mercado_menor": "Carrefour (online)",
       "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970",
       "preco_maior": 32.99,
       "mercado_maior": "Pão de Açúcar (online)",
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
-      "diferenca": 8.0,
+      "diferenca": 11.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-20"
+      "atualizado": "2026-12-21"
+    },
+    {
+      "sku": "arroz branco|camil|massa|2000",
+      "cidade": "São Paulo / SP",
+      "produto": "Arroz branco",
+      "marca": "Camil",
+      "tamanho": "2",
+      "unidade": "kg",
+      "preco_menor": 9.89,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
+      "preco_maior": 13.18,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
+      "diferenca": 3.29,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-21"
     },
     {
       "sku": "creme de leite|nestle|massa|300",
@@ -51,23 +68,6 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 1.8,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-20"
-    },
-    {
-      "sku": "arroz branco|camil|massa|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "2",
-      "unidade": "kg",
-      "preco_menor": 11.59,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
-      "preco_maior": 13.18,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
-      "diferenca": 1.59,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-20"
     },
@@ -129,13 +129,13 @@
       "marca": "Guaraná Antarctica",
       "tamanho": "200",
       "unidade": "ml",
-      "preco_menor": 1.79,
-      "mercado_menor": "Sonda (online)",
-      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
-      "preco_maior": 2.09,
-      "mercado_maior": "Carrefour (online)",
-      "link_maior": "https://mercado.carrefour.com.br/produto/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-312793645",
-      "diferenca": 0.3,
+      "preco_menor": 1.69,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-312793645",
+      "preco_maior": 1.79,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
+      "diferenca": 0.1,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-20"
     }

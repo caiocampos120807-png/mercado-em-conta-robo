@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-21T00:38:24+00:00",
-  "ofertas_ativas": 562,
-  "produtos_arquivados": 1691,
-  "registrados_antes": 570,
-  "novos_links_confirmados": 49,
+  "atualizado_utc": "2026-12-21T19:09:47+00:00",
+  "ofertas_ativas": 573,
+  "produtos_arquivados": 1697,
+  "registrados_antes": 562,
+  "novos_links_confirmados": 11,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 48,
+      "ofertas": 50,
       "mercados": 4
     },
     {
@@ -42,12 +42,12 @@
     },
     {
       "item": "Ovos",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 139,
+      "ofertas": 140,
       "mercados": 2
     },
     {
@@ -88,6 +88,11 @@
     {
       "item": "Tomate",
       "ofertas": 3,
+      "mercados": 1
+    },
+    {
+      "item": "Alho",
+      "ofertas": 4,
       "mercados": 1
     },
     {
