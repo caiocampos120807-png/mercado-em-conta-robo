@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-21T19:09:47+00:00",
-  "ofertas_ativas": 573,
-  "produtos_arquivados": 1697,
-  "registrados_antes": 562,
-  "novos_links_confirmados": 11,
+  "atualizado_utc": "2026-12-22T02:55:07+00:00",
+  "ofertas_ativas": 567,
+  "produtos_arquivados": 1708,
+  "registrados_antes": 573,
+  "novos_links_confirmados": 15,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 50,
+      "ofertas": 49,
       "mercados": 4
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 50,
+      "ofertas": 52,
       "mercados": 2
     },
     {
@@ -32,12 +32,12 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 96,
+      "ofertas": 97,
       "mercados": 2
     },
     {
       "item": "Macarrão",
-      "ofertas": 12,
+      "ofertas": 16,
       "mercados": 2
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "item": "Molho de tomate",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 1
     },
     {
@@ -77,17 +77,17 @@
     },
     {
       "item": "Batata",
-      "ofertas": 15,
+      "ofertas": 14,
       "mercados": 1
     },
     {
       "item": "Cebola",
-      "ofertas": 5,
+      "ofertas": 4,
       "mercados": 1
     },
     {
       "item": "Tomate",
-      "ofertas": 3,
+      "ofertas": 2,
       "mercados": 1
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "item": "Desinfetante",
-      "ofertas": 4,
+      "ofertas": 2,
       "mercados": 1
     },
     {
