@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-22T02:55:07+00:00",
-  "ofertas_ativas": 567,
-  "produtos_arquivados": 1708,
-  "registrados_antes": 573,
-  "novos_links_confirmados": 15,
+  "atualizado_utc": "2026-12-22T16:58:58+00:00",
+  "ofertas_ativas": 591,
+  "produtos_arquivados": 1728,
+  "registrados_antes": 567,
+  "novos_links_confirmados": 24,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 49,
+      "ofertas": 51,
       "mercados": 4
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 52,
+      "ofertas": 54,
       "mercados": 2
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "item": "Banana",
-      "ofertas": 8,
+      "ofertas": 9,
       "mercados": 1
     },
     {
