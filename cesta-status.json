@@ -1,23 +1,23 @@
 {
-  "atualizado_utc": "2026-12-22T16:58:58+00:00",
-  "ofertas_ativas": 591,
-  "produtos_arquivados": 1728,
-  "registrados_antes": 567,
-  "novos_links_confirmados": 24,
+  "atualizado_utc": "2026-12-23T01:36:54+00:00",
+  "ofertas_ativas": 564,
+  "produtos_arquivados": 1744,
+  "registrados_antes": 591,
+  "novos_links_confirmados": 20,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 51,
+      "ofertas": 50,
       "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 23,
-      "mercados": 4
+      "ofertas": 22,
+      "mercados": 3
     },
     {
       "item": "Leite UHT",
-      "ofertas": 54,
+      "ofertas": 59,
       "mercados": 2
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 16,
+      "ofertas": 15,
       "mercados": 2
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 140,
+      "ofertas": 138,
       "mercados": 2
     },
     {
@@ -56,38 +56,28 @@
       "mercados": 2
     },
     {
-      "item": "Farinha de trigo",
-      "ofertas": 2,
-      "mercados": 1
-    },
-    {
       "item": "Molho de tomate",
       "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Manteiga ou margarina",
-      "ofertas": 3,
+      "ofertas": 11,
       "mercados": 1
     },
     {
       "item": "Queijo",
-      "ofertas": 7,
-      "mercados": 2
-    },
-    {
-      "item": "Batata",
-      "ofertas": 14,
+      "ofertas": 3,
       "mercados": 1
     },
     {
-      "item": "Cebola",
-      "ofertas": 4,
+      "item": "Batata",
+      "ofertas": 2,
       "mercados": 1
     },
     {
       "item": "Tomate",
-      "ofertas": 2,
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -98,11 +88,6 @@
     {
       "item": "Banana",
       "ofertas": 9,
-      "mercados": 1
-    },
-    {
-      "item": "Maçã",
-      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -117,7 +102,7 @@
     },
     {
       "item": "Desinfetante",
-      "ofertas": 2,
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -132,7 +117,7 @@
     },
     {
       "item": "Shampoo",
-      "ofertas": 3,
+      "ofertas": 1,
       "mercados": 1
     }
   ],
