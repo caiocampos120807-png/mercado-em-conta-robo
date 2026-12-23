@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-23T01:36:54+00:00",
-  "ofertas_ativas": 564,
-  "produtos_arquivados": 1744,
-  "registrados_antes": 591,
-  "novos_links_confirmados": 20,
+  "atualizado_utc": "2026-12-23T16:45:50+00:00",
+  "ofertas_ativas": 573,
+  "produtos_arquivados": 1752,
+  "registrados_antes": 564,
+  "novos_links_confirmados": 9,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,12 +12,12 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 22,
-      "mercados": 3
+      "ofertas": 23,
+      "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 59,
+      "ofertas": 64,
       "mercados": 2
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "item": "Manteiga ou margarina",
-      "ofertas": 11,
+      "ofertas": 12,
       "mercados": 1
     },
     {

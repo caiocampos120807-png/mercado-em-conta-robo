@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-23T01:36:55+00:00",
+  "gerado_em_utc": "2026-12-23T16:45:50+00:00",
   "data_referencia": "2026-12-23",
-  "ofertas_validadas": 564,
-  "produtos_distintos_total": 546,
+  "ofertas_validadas": 573,
+  "produtos_distintos_total": 554,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 8,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 546,
+      "produtos_distintos": 554,
       "produtos_comparaveis": 8,
-      "ofertas": 564,
+      "ofertas": 573,
       "mercados": [
         {
           "nome": "Carrefour (online)",
@@ -20,7 +20,7 @@
         },
         {
           "nome": "Extra Mercado (online)",
-          "skus": 2
+          "skus": 3
         },
         {
           "nome": "Pão de Açúcar (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 421
+          "skus": 429
         }
       ]
     }
@@ -36,7 +36,7 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 423
+      "ofertas": 431
     },
     {
       "nome": "Carrefour (online)",
@@ -44,7 +44,7 @@
     },
     {
       "nome": "Extra Mercado (online)",
-      "ofertas": 2
+      "ofertas": 3
     },
     {
       "nome": "Pão de Açúcar (online)",
@@ -54,7 +54,7 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 200
+      "ofertas": 204
     },
     {
       "nome": "Carnes",
@@ -66,7 +66,7 @@
     },
     {
       "nome": "Laticínios",
-      "ofertas": 77
+      "ofertas": 82
     },
     {
       "nome": "Hortifruti",

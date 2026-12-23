@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-23T01:36:55+00:00",
+  "gerado_em_utc": "2026-12-23T16:45:50+00:00",
   "data_referencia": "2026-12-23",
   "comparacoes": [
     {
@@ -34,7 +34,7 @@
       "mercado_maior": "Sonda (online)",
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 3.07,
-      "quantidade_mercados": 3,
+      "quantidade_mercados": 4,
       "atualizado": "2026-12-23"
     },
     {
