@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-24T01:36:31+00:00",
+  "gerado_em_utc": "2026-12-24T16:37:45+00:00",
   "data_referencia": "2026-12-24",
-  "ofertas_validadas": 523,
-  "produtos_distintos_total": 504,
+  "ofertas_validadas": 556,
+  "produtos_distintos_total": 537,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 8,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 504,
+      "produtos_distintos": 537,
       "produtos_comparaveis": 8,
-      "ofertas": 523,
+      "ofertas": 556,
       "mercados": [
         {
           "nome": "Carrefour (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 392
+          "skus": 425
         }
       ]
     }
@@ -36,7 +36,7 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 394
+      "ofertas": 427
     },
     {
       "nome": "Carrefour (online)",
@@ -54,11 +54,11 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 159
+      "ofertas": 174
     },
     {
       "nome": "Carnes",
-      "ofertas": 145
+      "ofertas": 163
     },
     {
       "nome": "Laticínios",
