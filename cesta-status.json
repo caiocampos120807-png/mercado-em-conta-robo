@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-23T16:45:50+00:00",
-  "ofertas_ativas": 573,
-  "produtos_arquivados": 1752,
-  "registrados_antes": 564,
-  "novos_links_confirmados": 9,
+  "atualizado_utc": "2026-12-24T01:36:30+00:00",
+  "ofertas_ativas": 523,
+  "produtos_arquivados": 1762,
+  "registrados_antes": 573,
+  "novos_links_confirmados": 11,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 50,
+      "ofertas": 49,
       "mercados": 4
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 64,
+      "ofertas": 67,
       "mercados": 2
     },
     {
@@ -37,23 +37,23 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 15,
+      "ofertas": 14,
       "mercados": 2
     },
     {
       "item": "Ovos",
-      "ofertas": 5,
+      "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 138,
+      "ofertas": 136,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 21,
-      "mercados": 2
+      "ofertas": 20,
+      "mercados": 1
     },
     {
       "item": "Molho de tomate",
@@ -62,7 +62,7 @@
     },
     {
       "item": "Manteiga ou margarina",
-      "ofertas": 12,
+      "ofertas": 14,
       "mercados": 1
     },
     {
@@ -72,7 +72,12 @@
     },
     {
       "item": "Batata",
-      "ofertas": 2,
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
+      "item": "Cebola",
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -81,13 +86,8 @@
       "mercados": 1
     },
     {
-      "item": "Alho",
-      "ofertas": 4,
-      "mercados": 1
-    },
-    {
       "item": "Banana",
-      "ofertas": 9,
+      "ofertas": 6,
       "mercados": 1
     },
     {
