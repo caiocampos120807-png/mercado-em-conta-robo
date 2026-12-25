@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-24T16:37:45+00:00",
-  "data_referencia": "2026-12-24",
-  "ofertas_validadas": 556,
-  "produtos_distintos_total": 537,
+  "gerado_em_utc": "2026-12-25T01:27:45+00:00",
+  "data_referencia": "2026-12-25",
+  "ofertas_validadas": 489,
+  "produtos_distintos_total": 477,
   "mercados_com_precos": 4,
-  "comparacoes_possiveis_por_cidade": 8,
+  "comparacoes_possiveis_por_cidade": 5,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 537,
-      "produtos_comparaveis": 8,
-      "ofertas": 556,
+      "produtos_distintos": 477,
+      "produtos_comparaveis": 5,
+      "ofertas": 489,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 119
+          "skus": 65
         },
         {
           "nome": "Extra Mercado (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 425
+          "skus": 416
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 427
+      "ofertas": 418
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 124
+      "ofertas": 66
     },
     {
       "nome": "Extra Mercado (online)",
@@ -53,32 +53,32 @@
   ],
   "categorias": [
     {
-      "nome": "Mercearia",
-      "ofertas": 174
-    },
-    {
       "nome": "Carnes",
       "ofertas": 163
     },
     {
-      "nome": "Laticínios",
-      "ofertas": 85
+      "nome": "Mercearia",
+      "ofertas": 154
     },
     {
       "nome": "Bebidas",
-      "ofertas": 84
+      "ofertas": 73
+    },
+    {
+      "nome": "Laticínios",
+      "ofertas": 59
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 34
+      "ofertas": 26
     },
     {
       "nome": "Limpeza",
-      "ofertas": 9
+      "ofertas": 8
     },
     {
       "nome": "Higiene",
-      "ofertas": 7
+      "ofertas": 6
     }
   ],
   "registros_rejeitados": 0,

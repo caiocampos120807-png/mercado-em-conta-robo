@@ -1,28 +1,28 @@
 {
-  "atualizado_utc": "2026-12-24T16:37:45+00:00",
-  "ofertas_ativas": 556,
-  "produtos_arquivados": 1794,
-  "registrados_antes": 523,
-  "novos_links_confirmados": 33,
+  "atualizado_utc": "2026-12-25T01:27:45+00:00",
+  "ofertas_ativas": 489,
+  "produtos_arquivados": 1816,
+  "registrados_antes": 556,
+  "novos_links_confirmados": 23,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 49,
+      "ofertas": 32,
       "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 23,
+      "ofertas": 20,
       "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 67,
+      "ofertas": 44,
       "mercados": 2
     },
     {
       "item": "Café",
-      "ofertas": 38,
+      "ofertas": 28,
       "mercados": 3
     },
     {
@@ -33,16 +33,16 @@
     {
       "item": "Açúcar",
       "ofertas": 97,
-      "mercados": 2
+      "mercados": 1
     },
     {
       "item": "Macarrão",
-      "ofertas": 14,
-      "mercados": 2
+      "ofertas": 12,
+      "mercados": 1
     },
     {
       "item": "Ovos",
-      "ofertas": 3,
+      "ofertas": 1,
       "mercados": 1
     },
     {
@@ -66,11 +66,6 @@
       "mercados": 1
     },
     {
-      "item": "Queijo",
-      "ofertas": 3,
-      "mercados": 1
-    },
-    {
       "item": "Batata",
       "ofertas": 1,
       "mercados": 1
@@ -78,16 +73,6 @@
     {
       "item": "Cebola",
       "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Tomate",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Banana",
-      "ofertas": 6,
       "mercados": 1
     },
     {
@@ -101,22 +86,12 @@
       "mercados": 2
     },
     {
-      "item": "Desinfetante",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
       "item": "Sabonete",
       "ofertas": 3,
       "mercados": 1
     },
     {
       "item": "Pasta de dente",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Shampoo",
       "ofertas": 1,
       "mercados": 1
     }

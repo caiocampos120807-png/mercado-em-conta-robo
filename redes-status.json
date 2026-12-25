@@ -1,12 +1,12 @@
 {
-  "gerado_em_utc": "2026-12-24T16:37:44+00:00",
+  "gerado_em_utc": "2026-12-25T01:27:45+00:00",
   "redes_candidatas": 6,
-  "novos_links_descobertos": 5,
+  "novos_links_descobertos": 0,
   "paginas_listagem_consultadas": 14,
-  "paginas_produto_consultadas": 4,
+  "paginas_produto_consultadas": 0,
   "ofertas_na_lista": 0,
-  "ofertas_na_pagina": 3,
-  "precos_ativos_total": 556,
+  "ofertas_na_pagina": 0,
+  "precos_ativos_total": 489,
   "redes": {
     "extra": {
       "nome": "Extra Mercado (online)",
@@ -18,7 +18,7 @@
     "carrefour": {
       "nome": "Carrefour (online)",
       "urls_descobertas": 791,
-      "precos_validos": 124,
+      "precos_validos": 66,
       "estado": "com preços confirmados",
       "localizacao_exigida": false
     },
@@ -54,11 +54,9 @@
   "avisos": [
     "listagem carrefour: ValueError: robots.txt impede acesso ou está indisponível",
     "listagem carrefour: ValueError: Host suspenso após bloqueio",
-    "listagem carrefour: ValueError: Host suspenso após bloqueio",
-    "listagem carrefour: ValueError: Host suspenso após bloqueio",
-    "listagem paguemenos: HTTPError: HTTP Error 404: Not Found",
-    "listagem carrefour: ValueError: Host suspenso após bloqueio",
-    "produto extra: ValueError: Preço indisponível"
+    "listagem atacadao: ValueError: Redirecionamento para URL diferente, sem confirmação",
+    "listagem mambo: HTTPError: HTTP Error 404: Not Found",
+    "listagem carrefour: ValueError: Host suspenso após bloqueio"
   ],
   "nota": "Redes candidatas NÃO são mercados com preços disponíveis. Preços online, sujeitos a loja/CEP. Bloqueio, ausência de preço e estoque desconhecido nunca geram ofertas fictícias."
 }

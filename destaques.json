@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-24T16:37:45+00:00",
-  "data_referencia": "2026-12-24",
+  "gerado_em_utc": "2026-12-25T01:27:45+00:00",
+  "data_referencia": "2026-12-25",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -55,40 +55,6 @@
       "atualizado": "2026-12-23"
     },
     {
-      "sku": "arroz branco|camil|massa|2000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "2",
-      "unidade": "kg",
-      "preco_menor": 11.59,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-2kg-324897936",
-      "preco_maior": 13.18,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-2kg/1000047424",
-      "diferenca": 1.59,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-22"
-    },
-    {
-      "sku": "arroz branco|camil|massa|1000",
-      "cidade": "São Paulo / SP",
-      "produto": "Arroz branco",
-      "marca": "Camil",
-      "tamanho": "1",
-      "unidade": "kg",
-      "preco_menor": 5.29,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-1kg-15310",
-      "preco_maior": 6.59,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
-      "diferenca": 1.3,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-22"
-    },
-    {
       "sku": "creme de leite|nestle|massa|300",
       "cidade": "São Paulo / SP",
       "produto": "Creme de leite",
@@ -121,29 +87,12 @@
       "diferenca": 0.8,
       "quantidade_mercados": 2,
       "atualizado": "2026-12-23"
-    },
-    {
-      "sku": "refrigerante zero acucar|guarana antarctica|volume|200",
-      "cidade": "São Paulo / SP",
-      "produto": "Refrigerante Zero Açúcar",
-      "marca": "Guaraná Antarctica",
-      "tamanho": "200",
-      "unidade": "ml",
-      "preco_menor": 1.79,
-      "mercado_menor": "Sonda (online)",
-      "link_menor": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
-      "preco_maior": 2.09,
-      "mercado_maior": "Carrefour (online)",
-      "link_maior": "https://mercado.carrefour.com.br/produto/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-312793645",
-      "diferenca": 0.3,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-22"
     }
   ],
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 8
+      "comparacoes_com_diferenca": 5
     }
   ],
   "ofertas_rejeitadas": 0,
