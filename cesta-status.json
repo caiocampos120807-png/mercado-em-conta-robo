@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-26T01:18:18+00:00",
-  "ofertas_ativas": 433,
-  "produtos_arquivados": 1841,
-  "registrados_antes": 506,
-  "novos_links_confirmados": 10,
+  "atualizado_utc": "2026-12-26T15:50:50+00:00",
+  "ofertas_ativas": 439,
+  "produtos_arquivados": 1847,
+  "registrados_antes": 433,
+  "novos_links_confirmados": 6,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -42,7 +42,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 145,
+      "ofertas": 146,
       "mercados": 1
     },
     {

@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-26T01:18:18+00:00",
+  "gerado_em_utc": "2026-12-26T15:50:50+00:00",
   "data_referencia": "2026-12-26",
-  "ofertas_validadas": 433,
-  "produtos_distintos_total": 427,
+  "ofertas_validadas": 439,
+  "produtos_distintos_total": 433,
   "mercados_com_precos": 3,
   "comparacoes_possiveis_por_cidade": 2,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 3,
-      "produtos_distintos": 427,
+      "produtos_distintos": 433,
       "produtos_comparaveis": 2,
-      "ofertas": 433,
+      "ofertas": 439,
       "mercados": [
         {
           "nome": "Extra Mercado (online)",
@@ -24,7 +24,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 426
+          "skus": 432
         }
       ]
     }
@@ -32,7 +32,7 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 428
+      "ofertas": 434
     },
     {
       "nome": "Extra Mercado (online)",
@@ -46,11 +46,11 @@
   "categorias": [
     {
       "nome": "Carnes",
-      "ofertas": 165
+      "ofertas": 166
     },
     {
       "nome": "Mercearia",
-      "ofertas": 121
+      "ofertas": 124
     },
     {
       "nome": "Bebidas",
@@ -62,7 +62,7 @@
     },
     {
       "nome": "Hortifruti",
-      "ofertas": 25
+      "ofertas": 27
     },
     {
       "nome": "Limpeza",
