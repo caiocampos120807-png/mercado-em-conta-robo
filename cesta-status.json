@@ -1,13 +1,13 @@
 {
-  "atualizado_utc": "2026-12-27T00:52:05+00:00",
-  "ofertas_ativas": 406,
-  "produtos_arquivados": 1849,
-  "registrados_antes": 439,
-  "novos_links_confirmados": 2,
+  "atualizado_utc": "2026-12-27T16:18:07+00:00",
+  "ofertas_ativas": 460,
+  "produtos_arquivados": 1901,
+  "registrados_antes": 406,
+  "novos_links_confirmados": 54,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 19,
+      "ofertas": 21,
       "mercados": 3
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "item": "Café",
-      "ofertas": 14,
+      "ofertas": 15,
       "mercados": 2
     },
     {
@@ -37,12 +37,12 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 12,
+      "ofertas": 13,
       "mercados": 1
     },
     {
       "item": "Frango",
-      "ofertas": 147,
+      "ofertas": 149,
       "mercados": 1
     },
     {
@@ -53,6 +53,16 @@
     {
       "item": "Molho de tomate",
       "ofertas": 3,
+      "mercados": 1
+    },
+    {
+      "item": "Iogurte",
+      "ofertas": 45,
+      "mercados": 1
+    },
+    {
+      "item": "Batata",
+      "ofertas": 1,
       "mercados": 1
     },
     {

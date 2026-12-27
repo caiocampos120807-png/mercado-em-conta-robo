@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-27T00:52:06+00:00",
+  "gerado_em_utc": "2026-12-27T16:18:07+00:00",
   "data_referencia": "2026-12-27",
   "comparacoes": [
     {
@@ -18,7 +18,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 5.0,
       "quantidade_mercados": 3,
-      "atualizado": "2026-12-26"
+      "atualizado": "2026-12-27"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 1.17,
       "quantidade_mercados": 3,
-      "atualizado": "2026-12-26"
+      "atualizado": "2026-12-27"
     }
   ],
   "cidades": [
