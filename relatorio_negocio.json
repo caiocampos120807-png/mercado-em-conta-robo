@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-26T15:50:50+00:00",
-  "data_referencia": "2026-12-26",
-  "ofertas_validadas": 439,
-  "produtos_distintos_total": 433,
+  "gerado_em_utc": "2026-12-27T00:52:06+00:00",
+  "data_referencia": "2026-12-27",
+  "ofertas_validadas": 406,
+  "produtos_distintos_total": 400,
   "mercados_com_precos": 3,
   "comparacoes_possiveis_por_cidade": 2,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 3,
-      "produtos_distintos": 433,
+      "produtos_distintos": 400,
       "produtos_comparaveis": 2,
-      "ofertas": 439,
+      "ofertas": 406,
       "mercados": [
         {
           "nome": "Extra Mercado (online)",
@@ -24,7 +24,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 432
+          "skus": 399
         }
       ]
     }
@@ -32,7 +32,7 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 434
+      "ofertas": 401
     },
     {
       "nome": "Extra Mercado (online)",
@@ -46,11 +46,11 @@
   "categorias": [
     {
       "nome": "Carnes",
-      "ofertas": 166
+      "ofertas": 156
     },
     {
       "nome": "Mercearia",
-      "ofertas": 124
+      "ofertas": 106
     },
     {
       "nome": "Bebidas",
@@ -65,12 +65,12 @@
       "ofertas": 27
     },
     {
-      "nome": "Limpeza",
-      "ofertas": 7
-    },
-    {
       "nome": "Higiene",
       "ofertas": 5
+    },
+    {
+      "nome": "Limpeza",
+      "ofertas": 2
     }
   ],
   "registros_rejeitados": 0,

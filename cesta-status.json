@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-26T15:50:50+00:00",
-  "ofertas_ativas": 439,
-  "produtos_arquivados": 1847,
-  "registrados_antes": 433,
-  "novos_links_confirmados": 6,
+  "atualizado_utc": "2026-12-27T00:52:05+00:00",
+  "ofertas_ativas": 406,
+  "produtos_arquivados": 1849,
+  "registrados_antes": 439,
+  "novos_links_confirmados": 2,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,7 +12,7 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 5,
+      "ofertas": 6,
       "mercados": 3
     },
     {
@@ -42,7 +42,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 146,
+      "ofertas": 147,
       "mercados": 1
     },
     {
@@ -52,11 +52,6 @@
     },
     {
       "item": "Molho de tomate",
-      "ofertas": 3,
-      "mercados": 1
-    },
-    {
-      "item": "Manteiga ou margarina",
       "ofertas": 3,
       "mercados": 1
     },
@@ -72,7 +67,7 @@
     },
     {
       "item": "Água sanitária",
-      "ofertas": 7,
+      "ofertas": 2,
       "mercados": 1
     },
     {
