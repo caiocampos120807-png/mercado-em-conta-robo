@@ -1,29 +1,29 @@
 {
-  "atualizado_utc": "2026-12-28T01:12:04+00:00",
-  "ofertas_ativas": 436,
-  "produtos_arquivados": 1920,
-  "registrados_antes": 460,
-  "novos_links_confirmados": 19,
+  "atualizado_utc": "2026-12-28T20:14:13+00:00",
+  "ofertas_ativas": 513,
+  "produtos_arquivados": 1943,
+  "registrados_antes": 436,
+  "novos_links_confirmados": 77,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 21,
-      "mercados": 3
+      "ofertas": 35,
+      "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 6,
-      "mercados": 3
+      "ofertas": 8,
+      "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 35,
-      "mercados": 1
+      "ofertas": 76,
+      "mercados": 2
     },
     {
       "item": "Café",
-      "ofertas": 15,
-      "mercados": 2
+      "ofertas": 22,
+      "mercados": 3
     },
     {
       "item": "Óleo de cozinha",
@@ -32,8 +32,8 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 98,
-      "mercados": 1
+      "ofertas": 99,
+      "mercados": 2
     },
     {
       "item": "Macarrão",
@@ -67,6 +67,11 @@
     },
     {
       "item": "Banana",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
+      "item": "Laranja",
       "ofertas": 1,
       "mercados": 1
     },
