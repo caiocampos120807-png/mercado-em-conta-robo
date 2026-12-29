@@ -1,23 +1,23 @@
 {
-  "atualizado_utc": "2026-12-29T03:56:25+00:00",
-  "ofertas_ativas": 580,
-  "produtos_arquivados": 1955,
-  "registrados_antes": 513,
-  "novos_links_confirmados": 76,
+  "atualizado_utc": "2026-12-29T17:28:28+00:00",
+  "ofertas_ativas": 609,
+  "produtos_arquivados": 1975,
+  "registrados_antes": 580,
+  "novos_links_confirmados": 29,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
-      "ofertas": 49,
+      "ofertas": 53,
       "mercados": 4
     },
     {
       "item": "Feijão",
-      "ofertas": 23,
+      "ofertas": 25,
       "mercados": 4
     },
     {
       "item": "Leite UHT",
-      "ofertas": 100,
+      "ofertas": 103,
       "mercados": 2
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "item": "Óleo de cozinha",
-      "ofertas": 2,
+      "ofertas": 3,
       "mercados": 2
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "item": "Macarrão",
-      "ofertas": 13,
+      "ofertas": 14,
       "mercados": 1
     },
     {
@@ -53,6 +53,16 @@
     {
       "item": "Carne bovina",
       "ofertas": 20,
+      "mercados": 1
+    },
+    {
+      "item": "Molho de tomate",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
+      "item": "Manteiga ou margarina",
+      "ofertas": 11,
       "mercados": 1
     },
     {
