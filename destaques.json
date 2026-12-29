@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-28T20:14:13+00:00",
-  "data_referencia": "2026-12-28",
+  "gerado_em_utc": "2026-12-29T03:56:26+00:00",
+  "data_referencia": "2026-12-29",
   "comparacoes": [
     {
       "sku": "arroz branco|camil|massa|5000",
@@ -19,6 +19,23 @@
       "diferenca": 11.8,
       "quantidade_mercados": 4,
       "atualizado": "2026-12-28"
+    },
+    {
+      "sku": "leite integral|ninho|volume|1000",
+      "cidade": "São Paulo / SP",
+      "produto": "Leite integral",
+      "marca": "Ninho",
+      "tamanho": "1",
+      "unidade": "l",
+      "preco_menor": 5.69,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-ninho-forti-vitaminado-1-l-6257825",
+      "preco_maior": 8.79,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-zero-lactose-integral-ninho-1-litro/1000012313",
+      "diferenca": 3.1,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-29"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -126,7 +143,7 @@
   "cidades": [
     {
       "cidade": "São Paulo / SP",
-      "comparacoes_com_diferenca": 7
+      "comparacoes_com_diferenca": 8
     }
   ],
   "ofertas_rejeitadas": 0,

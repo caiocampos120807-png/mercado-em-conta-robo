@@ -1,6 +1,6 @@
 # Comparações da semana — Mercado em Conta
 
-Dados de referência: 28/12/2026.
+Dados de referência: 29/12/2026.
 
 Valores observados em páginas de supermercados; sujeitos a CEP, estoque e alterações. 
 A diferença de preço **não é** desconto ou economia realizada.
@@ -9,6 +9,7 @@ A diferença de preço **não é** desconto ou economia realizada.
 ## São Paulo / SP
 
 - Arroz branco Camil 5kg: R$ 21.19 em Carrefour (online); R$ 32.99 em Pão de Açúcar (online). Diferença R$ 11.80. Fontes: https://mercado.carrefour.com.br/produto/arroz-branco-camil-tipo-1-5kg-1970 | https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg
+- Leite integral Ninho 1l: R$ 5.69 em Carrefour (online); R$ 8.79 em Sonda (online). Diferença R$ 3.10. Fontes: https://mercado.carrefour.com.br/produto/leite-integral-uht-ninho-forti-vitaminado-1-l-6257825 | https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-zero-lactose-integral-ninho-1-litro/1000012313
 - Feijão carioca Camil 1kg: R$ 7.59 em Carrefour (online); R$ 10.66 em Sonda (online). Diferença R$ 3.07. Fontes: https://mercado.carrefour.com.br/produto/feijao-carioca-camil-1kg-2927 | https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726
 - Creme de Leite Nestlé 300g: R$ 6.98 em Carrefour (online); R$ 9.45 em Sonda (online). Diferença R$ 2.47. Fontes: https://mercado.carrefour.com.br/produto/creme-de-leite-nestle-300g-4707 | https://www.sondadelivery.com.br/delivery/produto/creme-de-leite-nestle-300g/1000004980
 - Leite integral Itambé 1l: R$ 4.39 em Carrefour (online); R$ 6.55 em Sonda (online). Diferença R$ 2.16. Fontes: https://mercado.carrefour.com.br/produto/leite-uht-integral-itambe-caixa-com-tampa-1-l-3406 | https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-itambe-1-litro/1000042220
