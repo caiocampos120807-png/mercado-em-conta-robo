@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-30T02:07:51+00:00",
+  "gerado_em_utc": "2026-12-30T17:13:30+00:00",
   "data_referencia": "2026-12-30",
   "comparacoes": [
     {
@@ -18,7 +18,7 @@
       "link_maior": "https://www.paodeacucar.com/produto/41329/arroz-agulhinha-tipo-1-camil-pacote-5kg",
       "diferenca": 11.8,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "feijao carioca|camil|massa|1000",
@@ -35,7 +35,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/feijao-carioca-camil--1kg/1000001726",
       "diferenca": 3.07,
       "quantidade_mercados": 4,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "creme de leite|nestle|massa|300",
@@ -52,24 +52,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/creme-de-leite-nestle-300g/1000004980",
       "diferenca": 2.47,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
-    },
-    {
-      "sku": "leite integral|itambe|volume|1000",
-      "cidade": "São Paulo / SP",
-      "produto": "Leite integral",
-      "marca": "Itambé",
-      "tamanho": "1",
-      "unidade": "l",
-      "preco_menor": 4.39,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/leite-uht-integral-itambe-caixa-com-tampa-1-l-3406",
-      "preco_maior": 6.55,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-itambe-1-litro/1000042220",
-      "diferenca": 2.16,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "arroz branco|camil|massa|1000",
@@ -86,7 +69,24 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/arroz-branco-camil-1kg/1000001137",
       "diferenca": 2.1,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
+    },
+    {
+      "sku": "leite integral|itambe|volume|1000",
+      "cidade": "São Paulo / SP",
+      "produto": "Leite integral",
+      "marca": "Itambé",
+      "tamanho": "1",
+      "unidade": "l",
+      "preco_menor": 5.19,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/leite-uht-integral-itambe-caixa-com-tampa-1-l-3406",
+      "preco_maior": 6.55,
+      "mercado_maior": "Sonda (online)",
+      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-itambe-1-litro/1000042220",
+      "diferenca": 1.36,
+      "quantidade_mercados": 2,
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "leite integral|ninho|volume|1000",
@@ -103,7 +103,24 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-ninho-1-litro/1000012314",
       "diferenca": 1.2,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
+    },
+    {
+      "sku": "leite integral|parmalat|volume|1000",
+      "cidade": "São Paulo / SP",
+      "produto": "Leite integral",
+      "marca": "Parmalat",
+      "tamanho": "1",
+      "unidade": "l",
+      "preco_menor": 5.19,
+      "mercado_menor": "Carrefour (online)",
+      "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-parmalat-1-litro-13708",
+      "preco_maior": 6.29,
+      "mercado_maior": "Pão de Açúcar (online)",
+      "link_maior": "https://www.paodeacucar.com/produto/97827/leite-longa-vida-integral-parmalat-1-litro",
+      "diferenca": 1.1,
+      "quantidade_mercados": 3,
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "arroz parboilizado|camil|massa|1000",
@@ -120,24 +137,7 @@
       "link_maior": "https://mercado.carrefour.com.br/produto/arroz-parboilizado-longo-fino-tipo-1-camil-todo-dia-1-kg-2446",
       "diferenca": 0.6,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
-    },
-    {
-      "sku": "leite integral|parmalat|volume|1000",
-      "cidade": "São Paulo / SP",
-      "produto": "Leite integral",
-      "marca": "Parmalat",
-      "tamanho": "1",
-      "unidade": "l",
-      "preco_menor": 5.19,
-      "mercado_menor": "Carrefour (online)",
-      "link_menor": "https://mercado.carrefour.com.br/produto/leite-integral-uht-parmalat-1-litro-13708",
-      "preco_maior": 5.69,
-      "mercado_maior": "Sonda (online)",
-      "link_maior": "https://www.sondadelivery.com.br/delivery/produto/leite-longa-vida-integral-parmalat-1-litro/1000012315",
-      "diferenca": 0.5,
-      "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
     },
     {
       "sku": "refrigerante zero acucar|guarana antarctica|volume|200",
@@ -154,7 +154,7 @@
       "link_maior": "https://www.sondadelivery.com.br/delivery/produto/refrigerante-zero-acucar-guarana-antarctica-200ml/1000039004",
       "diferenca": 0.4,
       "quantidade_mercados": 2,
-      "atualizado": "2026-12-29"
+      "atualizado": "2026-12-30"
     }
   ],
   "cidades": [

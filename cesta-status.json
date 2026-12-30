@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-30T02:07:50+00:00",
-  "ofertas_ativas": 579,
-  "produtos_arquivados": 1993,
-  "registrados_antes": 609,
-  "novos_links_confirmados": 19,
+  "atualizado_utc": "2026-12-30T17:13:29+00:00",
+  "ofertas_ativas": 600,
+  "produtos_arquivados": 2011,
+  "registrados_antes": 579,
+  "novos_links_confirmados": 21,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -17,8 +17,8 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 104,
-      "mercados": 2
+      "ofertas": 107,
+      "mercados": 3
     },
     {
       "item": "Café",
