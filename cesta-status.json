@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-29T17:28:28+00:00",
-  "ofertas_ativas": 609,
-  "produtos_arquivados": 1975,
-  "registrados_antes": 580,
-  "novos_links_confirmados": 29,
+  "atualizado_utc": "2026-12-30T02:07:50+00:00",
+  "ofertas_ativas": 579,
+  "produtos_arquivados": 1993,
+  "registrados_antes": 609,
+  "novos_links_confirmados": 19,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 103,
+      "ofertas": 104,
       "mercados": 2
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "item": "Açúcar",
-      "ofertas": 99,
+      "ofertas": 100,
       "mercados": 2
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 151,
+      "ofertas": 153,
       "mercados": 2
     },
     {
@@ -66,18 +66,13 @@
       "mercados": 1
     },
     {
+      "item": "Queijo",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
       "item": "Iogurte",
-      "ofertas": 54,
-      "mercados": 1
-    },
-    {
-      "item": "Batata",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Cebola",
-      "ofertas": 1,
+      "ofertas": 9,
       "mercados": 1
     },
     {
