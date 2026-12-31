@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2026-12-30T17:13:30+00:00",
-  "data_referencia": "2026-12-30",
-  "ofertas_validadas": 600,
-  "produtos_distintos_total": 577,
+  "gerado_em_utc": "2026-12-31T01:57:21+00:00",
+  "data_referencia": "2026-12-31",
+  "ofertas_validadas": 591,
+  "produtos_distintos_total": 569,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 9,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 577,
+      "produtos_distintos": 569,
       "produtos_comparaveis": 9,
-      "ofertas": 600,
+      "ofertas": 591,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 129
+          "skus": 130
         },
         {
           "nome": "Extra Mercado (online)",
-          "skus": 3
+          "skus": 2
         },
         {
           "nome": "Pão de Açúcar (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 456
+          "skus": 447
         }
       ]
     }
@@ -36,25 +36,25 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 459
+      "ofertas": 450
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 135
-    },
-    {
-      "nome": "Extra Mercado (online)",
-      "ofertas": 3
+      "ofertas": 136
     },
     {
       "nome": "Pão de Açúcar (online)",
       "ofertas": 3
+    },
+    {
+      "nome": "Extra Mercado (online)",
+      "ofertas": 2
     }
   ],
   "categorias": [
     {
       "nome": "Carnes",
-      "ofertas": 169
+      "ofertas": 171
     },
     {
       "nome": "Mercearia",
@@ -62,11 +62,11 @@
     },
     {
       "nome": "Laticínios",
-      "ofertas": 146
+      "ofertas": 135
     },
     {
       "nome": "Bebidas",
-      "ofertas": 88
+      "ofertas": 87
     },
     {
       "nome": "Hortifruti",
@@ -74,7 +74,7 @@
     },
     {
       "nome": "Higiene",
-      "ofertas": 15
+      "ofertas": 16
     }
   ],
   "registros_rejeitados": 0,

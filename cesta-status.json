@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-30T17:13:29+00:00",
-  "ofertas_ativas": 600,
-  "produtos_arquivados": 2011,
-  "registrados_antes": 579,
-  "novos_links_confirmados": 21,
+  "atualizado_utc": "2026-12-31T01:57:21+00:00",
+  "ofertas_ativas": 591,
+  "produtos_arquivados": 2013,
+  "registrados_antes": 600,
+  "novos_links_confirmados": 4,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,12 +12,12 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 25,
-      "mercados": 4
+      "ofertas": 24,
+      "mercados": 3
     },
     {
       "item": "Leite UHT",
-      "ofertas": 107,
+      "ofertas": 106,
       "mercados": 3
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "item": "Frango",
-      "ofertas": 153,
+      "ofertas": 155,
       "mercados": 2
     },
     {
@@ -71,24 +71,9 @@
       "mercados": 1
     },
     {
-      "item": "Iogurte",
-      "ofertas": 9,
-      "mercados": 1
-    },
-    {
-      "item": "Banana",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
-      "item": "Laranja",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
       "item": "Papel higiênico",
-      "ofertas": 1,
-      "mercados": 1
+      "ofertas": 2,
+      "mercados": 2
     },
     {
       "item": "Sabonete",
