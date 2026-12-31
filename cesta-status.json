@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-31T01:57:21+00:00",
-  "ofertas_ativas": 591,
-  "produtos_arquivados": 2013,
-  "registrados_antes": 600,
-  "novos_links_confirmados": 4,
+  "atualizado_utc": "2026-12-31T17:24:26+00:00",
+  "ofertas_ativas": 606,
+  "produtos_arquivados": 2023,
+  "registrados_antes": 591,
+  "novos_links_confirmados": 15,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -47,13 +47,13 @@
     },
     {
       "item": "Frango",
-      "ofertas": 155,
+      "ofertas": 158,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 20,
-      "mercados": 1
+      "ofertas": 22,
+      "mercados": 2
     },
     {
       "item": "Molho de tomate",
@@ -71,8 +71,18 @@
       "mercados": 1
     },
     {
-      "item": "Papel higiênico",
+      "item": "Cebola",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
+      "item": "Alho",
       "ofertas": 2,
+      "mercados": 1
+    },
+    {
+      "item": "Papel higiênico",
+      "ofertas": 3,
       "mercados": 2
     },
     {
