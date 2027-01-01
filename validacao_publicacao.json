@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "validado_em_utc": "2027-01-01T02:08:53+00:00",
+  "validado_em_utc": "2027-01-01T17:36:29+00:00",
   "pode_publicar": true,
-  "resultado": "Validação passou: 562 -> 603 ofertas recentes.",
+  "resultado": "Validação passou: 603 -> 649 ofertas recentes.",
   "regra": "Bloqueia CSV vazio ou perda >=75% das ofertas recentes quando havia pelo menos 20 antes. Não mantém preços antigos como atuais."
 }

@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2027-01-01T02:08:53+00:00",
-  "ofertas_ativas": 603,
-  "produtos_arquivados": 2035,
-  "registrados_antes": 606,
-  "novos_links_confirmados": 12,
+  "atualizado_utc": "2027-01-01T17:36:28+00:00",
+  "ofertas_ativas": 649,
+  "produtos_arquivados": 2077,
+  "registrados_antes": 603,
+  "novos_links_confirmados": 46,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -17,7 +17,7 @@
     },
     {
       "item": "Leite UHT",
-      "ofertas": 106,
+      "ofertas": 108,
       "mercados": 3
     },
     {
@@ -38,6 +38,11 @@
     {
       "item": "Macarrão",
       "ofertas": 14,
+      "mercados": 1
+    },
+    {
+      "item": "Ovos",
+      "ofertas": 3,
       "mercados": 1
     },
     {
@@ -71,19 +76,39 @@
       "mercados": 1
     },
     {
+      "item": "Cenoura",
+      "ofertas": 2,
+      "mercados": 1
+    },
+    {
       "item": "Papel higiênico",
       "ofertas": 3,
       "mercados": 2
     },
     {
+      "item": "Desinfetante",
+      "ofertas": 1,
+      "mercados": 1
+    },
+    {
       "item": "Sabonete",
-      "ofertas": 5,
+      "ofertas": 11,
       "mercados": 1
     },
     {
       "item": "Pasta de dente",
-      "ofertas": 3,
+      "ofertas": 5,
       "mercados": 2
+    },
+    {
+      "item": "Shampoo",
+      "ofertas": 3,
+      "mercados": 1
+    },
+    {
+      "item": "Aveia",
+      "ofertas": 1,
+      "mercados": 1
     }
   ],
   "aviso": "Catálogo histórico inclui preços vencidos; somente precos.csv contém ofertas recentes. Preços antigos não são atualizados artificialmente."
