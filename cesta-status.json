@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2026-12-31T17:24:26+00:00",
-  "ofertas_ativas": 606,
-  "produtos_arquivados": 2023,
-  "registrados_antes": 591,
-  "novos_links_confirmados": 15,
+  "atualizado_utc": "2027-01-01T02:08:53+00:00",
+  "ofertas_ativas": 603,
+  "produtos_arquivados": 2035,
+  "registrados_antes": 606,
+  "novos_links_confirmados": 12,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,7 +12,7 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 24,
+      "ofertas": 23,
       "mercados": 3
     },
     {
@@ -41,11 +41,6 @@
       "mercados": 1
     },
     {
-      "item": "Ovos",
-      "ofertas": 1,
-      "mercados": 1
-    },
-    {
       "item": "Frango",
       "ofertas": 158,
       "mercados": 2
@@ -61,11 +56,6 @@
       "mercados": 1
     },
     {
-      "item": "Manteiga ou margarina",
-      "ofertas": 11,
-      "mercados": 1
-    },
-    {
       "item": "Queijo",
       "ofertas": 1,
       "mercados": 1
@@ -77,7 +67,7 @@
     },
     {
       "item": "Alho",
-      "ofertas": 2,
+      "ofertas": 4,
       "mercados": 1
     },
     {
@@ -87,13 +77,13 @@
     },
     {
       "item": "Sabonete",
-      "ofertas": 3,
+      "ofertas": 5,
       "mercados": 1
     },
     {
       "item": "Pasta de dente",
-      "ofertas": 1,
-      "mercados": 1
+      "ofertas": 3,
+      "mercados": 2
     }
   ],
   "aviso": "Catálogo histórico inclui preços vencidos; somente precos.csv contém ofertas recentes. Preços antigos não são atualizados artificialmente."
