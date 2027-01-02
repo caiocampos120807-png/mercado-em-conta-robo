@@ -1,6 +1,6 @@
 # Comparações da semana — Mercado em Conta
 
-Dados de referência: 01/01/2027.
+Dados de referência: 02/01/2027.
 
 Valores observados em páginas de supermercados; sujeitos a CEP, estoque e alterações. 
 A diferença de preço **não é** desconto ou economia realizada.
