@@ -1,9 +1,9 @@
 {
-  "atualizado_utc": "2027-01-02T02:13:23+00:00",
-  "ofertas_ativas": 637,
-  "produtos_arquivados": 2097,
-  "registrados_antes": 649,
-  "novos_links_confirmados": 32,
+  "atualizado_utc": "2027-01-02T16:30:21+00:00",
+  "ofertas_ativas": 677,
+  "produtos_arquivados": 2131,
+  "registrados_antes": 637,
+  "novos_links_confirmados": 40,
   "prioridades_familia_4": [
     {
       "item": "Arroz",
@@ -12,7 +12,7 @@
     },
     {
       "item": "Feijão",
-      "ofertas": 23,
+      "ofertas": 24,
       "mercados": 3
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "item": "Frango",
-      "ofertas": 162,
+      "ofertas": 165,
       "mercados": 2
     },
     {
       "item": "Carne bovina",
-      "ofertas": 25,
+      "ofertas": 28,
       "mercados": 2
     },
     {
@@ -67,8 +67,8 @@
     },
     {
       "item": "Queijo",
-      "ofertas": 1,
-      "mercados": 1
+      "ofertas": 2,
+      "mercados": 2
     },
     {
       "item": "Cebola",
@@ -87,7 +87,7 @@
     },
     {
       "item": "Papel higiênico",
-      "ofertas": 4,
+      "ofertas": 5,
       "mercados": 2
     },
     {

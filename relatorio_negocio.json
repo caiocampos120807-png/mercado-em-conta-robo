@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "gerado_em_utc": "2027-01-02T02:13:23+00:00",
+  "gerado_em_utc": "2027-01-02T16:30:21+00:00",
   "data_referencia": "2027-01-02",
-  "ofertas_validadas": 637,
-  "produtos_distintos_total": 615,
+  "ofertas_validadas": 677,
+  "produtos_distintos_total": 654,
   "mercados_com_precos": 4,
   "comparacoes_possiveis_por_cidade": 9,
   "cidades": [
     {
       "cidade": "São Paulo / SP",
       "mercados_com_preco": 4,
-      "produtos_distintos": 615,
+      "produtos_distintos": 654,
       "produtos_comparaveis": 9,
-      "ofertas": 637,
+      "ofertas": 677,
       "mercados": [
         {
           "nome": "Carrefour (online)",
-          "skus": 141
+          "skus": 149
         },
         {
           "nome": "Extra Mercado (online)",
@@ -28,7 +28,7 @@
         },
         {
           "nome": "Sonda (online)",
-          "skus": 482
+          "skus": 513
         }
       ]
     }
@@ -36,11 +36,11 @@
   "mercados": [
     {
       "nome": "Sonda (online)",
-      "ofertas": 485
+      "ofertas": 517
     },
     {
       "nome": "Carrefour (online)",
-      "ofertas": 147
+      "ofertas": 155
     },
     {
       "nome": "Pão de Açúcar (online)",
@@ -54,15 +54,15 @@
   "categorias": [
     {
       "nome": "Mercearia",
-      "ofertas": 182
+      "ofertas": 199
     },
     {
       "nome": "Carnes",
-      "ofertas": 178
+      "ofertas": 182
     },
     {
       "nome": "Laticínios",
-      "ofertas": 137
+      "ofertas": 155
     },
     {
       "nome": "Bebidas",
@@ -74,7 +74,7 @@
     },
     {
       "nome": "Higiene",
-      "ofertas": 24
+      "ofertas": 25
     },
     {
       "nome": "Limpeza",
